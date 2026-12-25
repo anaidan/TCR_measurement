@@ -1,0 +1,1252 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4")
+	(paper "A4")
+	(lib_symbols)
+	(junction
+		(at 157.48 77.47)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "529cfb7d-ca77-40f1-a15d-b64fcf4372eb")
+	)
+	(wire
+		(pts
+			(xy 149.86 72.39) (xy 165.1 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "042776c5-efdd-4f63-bd92-8b66916aee17")
+	)
+	(wire
+		(pts
+			(xy 213.36 93.98) (xy 226.06 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0a013960-90ac-4b83-9f87-e719135aece0")
+	)
+	(wire
+		(pts
+			(xy 213.36 121.92) (xy 226.06 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0b624b50-c6ab-4669-bd8c-a1028451ad9e")
+	)
+	(wire
+		(pts
+			(xy 213.36 96.52) (xy 226.06 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "1c0165e9-7f62-45c1-ae3f-c82c13dc5052")
+	)
+	(wire
+		(pts
+			(xy 213.36 101.6) (xy 226.06 101.6)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "218c0f85-62ea-44ea-9f2e-0f064dc79d7d")
+	)
+	(wire
+		(pts
+			(xy 78.74 127) (xy 93.98 127)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2320d8a4-82e8-40c9-b36f-bdd4c78c7744")
+	)
+	(wire
+		(pts
+			(xy 78.74 99.06) (xy 93.98 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2888f39f-edb4-4aca-a435-e5254fea6c08")
+	)
+	(wire
+		(pts
+			(xy 149.86 69.85) (xy 165.1 69.85)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "2a0251d4-8761-474a-b73c-cd69092c279d")
+	)
+	(wire
+		(pts
+			(xy 78.74 93.98) (xy 93.98 93.98)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "31661843-9a81-4229-8717-2dc1f5a41cf2")
+	)
+	(wire
+		(pts
+			(xy 149.86 63.5) (xy 165.1 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "33c96a59-959a-4d6a-acda-22f05888fbe3")
+	)
+	(bus
+		(pts
+			(xy 157.48 77.47) (xy 157.48 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "43ecf6b0-7fea-4d35-98ee-0c703c50af73")
+	)
+	(wire
+		(pts
+			(xy 213.36 125.73) (xy 226.06 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "4b5119c1-4bfc-4013-9341-540ad7133bc4")
+	)
+	(wire
+		(pts
+			(xy 78.74 120.65) (xy 93.98 120.65)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5261eeb3-90a8-4577-9833-4c3724e80031")
+	)
+	(wire
+		(pts
+			(xy 213.36 59.69) (xy 226.06 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "57c12c60-73cd-40af-a272-4eb9113a2519")
+	)
+	(wire
+		(pts
+			(xy 213.36 62.23) (xy 226.06 62.23)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5975ee34-7b2b-4939-8bf0-57cc12fae07e")
+	)
+	(wire
+		(pts
+			(xy 149.86 128.27) (xy 166.37 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5cec88f6-04dc-44a1-824e-1c1c17b5ac46")
+	)
+	(wire
+		(pts
+			(xy 149.86 57.15) (xy 165.1 57.15)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "71119780-72d0-4185-930d-8d0ba16f9bc0")
+	)
+	(wire
+		(pts
+			(xy 149.86 119.38) (xy 166.37 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "79163fd3-b3e4-439a-9797-b7e53437dbb3")
+	)
+	(bus
+		(pts
+			(xy 157.48 95.25) (xy 166.37 95.25)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7ad2eed7-712a-4ae3-bb6a-d03ac050f056")
+	)
+	(wire
+		(pts
+			(xy 149.86 99.06) (xy 166.37 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7f1419b5-14af-41b8-b71b-7e3cd34d2811")
+	)
+	(bus
+		(pts
+			(xy 157.48 77.47) (xy 165.1 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "83439819-96e4-4077-81d4-a5b2af9cf806")
+	)
+	(wire
+		(pts
+			(xy 213.36 119.38) (xy 226.06 119.38)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "84e2e01d-6c7c-45c4-888c-b0aa98a930e3")
+	)
+	(wire
+		(pts
+			(xy 78.74 118.11) (xy 93.98 118.11)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d9d346b-a280-4f64-9af9-5b5381097856")
+	)
+	(wire
+		(pts
+			(xy 78.74 66.04) (xy 93.98 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8ead277c-7b1e-43a6-880c-e78c9c385515")
+	)
+	(bus
+		(pts
+			(xy 78.74 76.2) (xy 93.98 76.2)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9b9b857b-5b61-47fd-8c9f-c3f51b978947")
+	)
+	(wire
+		(pts
+			(xy 149.86 121.92) (xy 166.37 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a3c8e1a3-b1c9-4817-ac3a-508ccb4e2e22")
+	)
+	(wire
+		(pts
+			(xy 149.86 125.73) (xy 166.37 125.73)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a721ef77-1872-47f7-9979-876e3be52c2c")
+	)
+	(wire
+		(pts
+			(xy 149.86 59.69) (xy 165.1 59.69)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "aea1a7fa-026e-45a6-b0ec-f309f2052864")
+	)
+	(bus
+		(pts
+			(xy 149.86 77.47) (xy 157.48 77.47)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "b789a9d6-9e11-4fe3-a5ab-15502f361c94")
+	)
+	(wire
+		(pts
+			(xy 213.36 128.27) (xy 226.06 128.27)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "c173aad2-066e-4950-996c-96b29f033890")
+	)
+	(wire
+		(pts
+			(xy 78.74 63.5) (xy 93.98 63.5)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "cb73b499-97ef-45c4-977c-d4898a94776d")
+	)
+	(wire
+		(pts
+			(xy 149.86 66.04) (xy 165.1 66.04)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "e87e627c-84cc-4542-82ab-85a0b8a3e826")
+	)
+	(sheet
+		(at 166.37 90.17)
+		(size 46.99 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "203f8915-0a7a-4513-999e-ecb4e844d8cb")
+		(property "Sheetname" "Pump_Interface"
+			(at 166.37 89.4584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Pump_Interface.kicad_sch"
+			(at 166.37 108.5346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PUMP_SPEED" output
+			(at 213.36 101.6 0)
+			(uuid "e6d072e6-bfdb-4631-bf20-ac5a517fb330")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI_SHARED{SPI}" input
+			(at 166.37 95.25 180)
+			(uuid "d2dc1d21-a4a7-4a71-b3e1-8c3c17ce5884")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+24V_PUMP_FILT_NEG" output
+			(at 213.36 96.52 0)
+			(uuid "e643e12f-48e4-4881-902a-eef7deb47943")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "+24V_PUMP_FILT_POS" output
+			(at 213.36 93.98 0)
+			(uuid "ecadf725-30cc-458b-95e4-dc6e4d8d60be")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "nCS_PUMP_SPEED_DAC" input
+			(at 166.37 99.06 180)
+			(uuid "33cf6957-7003-4f2a-9670-4f6f4e4eaef5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4"
+					(page "5")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 93.98 53.34)
+		(size 55.88 86.36)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "33b6538e-ef0c-4a91-b392-2ea5af3303e3")
+		(property "Sheetname" "Isolation_Interface"
+			(at 93.98 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Isolation_Interface.kicad_sch"
+			(at 93.98 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "SPI_SHARED{SPI}" output
+			(at 149.86 77.47 0)
+			(uuid "00a413d3-afab-44e8-bbc8-d72a90315570")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BUCK_LOAD_SW_EN" output
+			(at 149.86 59.69 0)
+			(uuid "175e7216-1357-4a5d-8f45-3c15115f4d4d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OCP_LATCH_MODE" output
+			(at 149.86 69.85 0)
+			(uuid "149f8621-7e80-43b4-b3b8-effb17a190d4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BUCK_HB_EN" output
+			(at 149.86 57.15 0)
+			(uuid "21c7aa08-ee88-4807-8f84-e738437d2255")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STEPPER_DIR" output
+			(at 149.86 128.27 0)
+			(uuid "d33bef3f-64b6-4823-8b04-620cef9adfc9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STEPPER_nEN" output
+			(at 149.86 119.38 0)
+			(uuid "df44646d-1f8c-450f-a2a3-a3be0231600a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STEPPER_STEP" input
+			(at 149.86 125.73 0)
+			(uuid "eb2e0a94-a1d1-4fe4-ba4a-95dbc50d9e84")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STEPPER_UART" input
+			(at 149.86 121.92 0)
+			(uuid "3997d0bc-df92-4368-916b-6402fb68a370")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "BUCK_OCP" input
+			(at 149.86 72.39 0)
+			(uuid "9348f659-d491-4d0a-9e1d-8f89ac185293")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "nCS_BUCK_OUT_TELEM" input
+			(at 149.86 66.04 0)
+			(uuid "10f2b1ec-8f27-4180-9f35-7629ed55e45a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "nCS_PUMP_SPEED_DAC" input
+			(at 149.86 99.06 0)
+			(uuid "eb4f8c70-b7bb-4684-8e7c-0f385cc48aa1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "nCS_BUCK_VOUT_DAC" input
+			(at 149.86 63.5 0)
+			(uuid "a096ad0c-d4f6-43dc-b2fc-9450ed461d0e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STEPPER_STEP_ISO" input
+			(at 93.98 127 180)
+			(uuid "8aef5673-3f4c-4653-8789-c4afc7b0235c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STEPPER_UART_RX_ISO" input
+			(at 93.98 120.65 180)
+			(uuid "d4cd5852-ee9c-4c1f-8478-b0efbb74f097")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STEPPER_UART_TX_ISO" input
+			(at 93.98 118.11 180)
+			(uuid "de474293-d7b4-4e49-93b5-0b32d4e16558")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nCS_IO_EXPANDER_ISO" input
+			(at 93.98 93.98 180)
+			(uuid "488f27b0-bdae-4a7f-90f4-2d4150d2bc24")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nCS_BUCK_OUT_TELEM_ISO" input
+			(at 93.98 66.04 180)
+			(uuid "d61a8c7f-7c35-4311-91f0-38fac0cf6af5")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nCS_BUCK_VOUT_DAC_ISO" input
+			(at 93.98 63.5 180)
+			(uuid "dbb1178e-6890-4620-b148-0cb4271e46b8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nCS_PUMP_SPEED_DAC_ISO" input
+			(at 93.98 99.06 180)
+			(uuid "5855d3ae-a256-4902-825c-3e64d66212e0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI_SHARED_ISO{SPI}" input
+			(at 93.98 76.2 180)
+			(uuid "d2b23cc5-f7f5-480c-9420-694b4210747e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4"
+					(page "4")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 45.72 53.34)
+		(size 33.02 86.36)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "38d3568c-71a1-4aec-ab90-3c8867ea5aa8")
+		(property "Sheetname" "Conn"
+			(at 45.72 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Conn.kicad_sch"
+			(at 45.72 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "nCS_BUCK_OUT_TELEM_ISO" output
+			(at 78.74 66.04 0)
+			(uuid "8da6e47f-66e7-4a1b-add0-25f6cae7a04f")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "nCS_BUCK_VOUT_DAC_ISO" output
+			(at 78.74 63.5 0)
+			(uuid "74f1cd97-5fe4-4707-a83f-8a2bf8b6eae9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "nCS_IO_EXPANDER_ISO" output
+			(at 78.74 93.98 0)
+			(uuid "33c77788-8dc2-4d47-adea-05ae37270a5a")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "nCS_PUMP_SPEED_DAC_ISO" output
+			(at 78.74 99.06 0)
+			(uuid "b72d9bd1-d1bc-41b4-a261-86c7f01d0b02")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI_SHARED_ISO{SPI}" output
+			(at 78.74 76.2 0)
+			(uuid "c45d726d-20a8-41df-b4d8-3e28fc712c97")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STEPPER_STEP_ISO" output
+			(at 78.74 127 0)
+			(uuid "d210a290-3844-4b5e-b9a6-a1b5ee77aeab")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STEPPER_UART_RX_ISO" output
+			(at 78.74 120.65 0)
+			(uuid "2e1425a2-31ab-4492-9718-c341e3a7c678")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STEPPER_UART_TX_ISO" output
+			(at 78.74 118.11 0)
+			(uuid "49204f4c-1c4c-484a-b5ce-61e3cfd3b170")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4"
+					(page "6")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 166.37 115.57)
+		(size 46.99 17.78)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "aa4ae4a1-4054-4223-950e-f79c25ff42b7")
+		(property "Sheetname" "Stepper_Driver"
+			(at 166.37 114.8584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Stepper_Driver.kicad_sch"
+			(at 166.37 133.9346 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "nEN" input
+			(at 166.37 119.38 180)
+			(uuid "8e8e039f-077c-4c1f-84e6-8fb42106050b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "UART" bidirectional
+			(at 166.37 121.92 180)
+			(uuid "3c33284c-0e76-47f7-a986-766918491cd4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "DIR" input
+			(at 166.37 128.27 180)
+			(uuid "5bb5bf2e-9867-478f-8bd2-fdcd142c25c0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "STEP" input
+			(at 166.37 125.73 180)
+			(uuid "9c35f7b7-61e5-4dcc-8f39-5142dc47247c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL_B1" output
+			(at 213.36 125.73 0)
+			(uuid "72ea14b5-4e71-455e-9dd7-267e67fe90b4")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL_B2" output
+			(at 213.36 128.27 0)
+			(uuid "f9c5ea08-49a7-454e-a61a-56ffb1280973")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL_A2" output
+			(at 213.36 121.92 0)
+			(uuid "abb09bb6-f00a-454d-97e5-7880b0ad984d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "COIL_A1" output
+			(at 213.36 119.38 0)
+			(uuid "99713618-583f-4e5b-9661-ba7046ef1304")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4"
+					(page "2")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 165.1 53.34)
+		(size 48.26 27.94)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "ccceb22b-3cce-4aae-9b54-3649033e74ee")
+		(property "Sheetname" "Buck_Converter"
+			(at 165.1 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Buck_Converter.kicad_sch"
+			(at 165.1 81.8646 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "HEATER_POS" output
+			(at 213.36 59.69 0)
+			(uuid "7508205c-bd23-450a-9851-83197a56ddb1")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "OCP_LATCH_MODE" input
+			(at 165.1 69.85 180)
+			(uuid "a8cb34fb-1aa2-46f1-a3b0-38dc5dd2d97d")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUCK_LOAD_SW_EN" input
+			(at 165.1 59.69 180)
+			(uuid "7ee8f161-6389-4da8-9228-3d406a125c78")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI_SHARED{SPI}" bidirectional
+			(at 165.1 77.47 180)
+			(uuid "edcd1f21-0740-4e60-a781-433ea803544b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUCK_HB_EN" input
+			(at 165.1 57.15 180)
+			(uuid "0817728b-f4b3-4379-80d1-6ec00d04c037")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nCS_BUCK_VOUT_DAC" input
+			(at 165.1 63.5 180)
+			(uuid "bf08c5b7-823f-4236-a91b-952977819138")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nCS_BUCK_OUT_TELEM" input
+			(at 165.1 66.04 180)
+			(uuid "2215be64-70fe-4477-9e53-48bab4bb6e9b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUCK_OCP" output
+			(at 165.1 72.39 180)
+			(uuid "3112a4c4-5f59-4dde-8c32-ac95e01929b2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEATER_NEG" output
+			(at 213.36 62.23 0)
+			(uuid "ef46f372-b21d-4a83-aa40-e159eb67c320")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4"
+					(page "3")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 93.98 30.48)
+		(size 33.02 10.16)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "d89cfa09-e0d1-44ae-b34d-ce320f2345ac")
+		(property "Sheetname" "Power_Supplies"
+			(at 93.98 29.7684 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power_Supplies.kicad_sch"
+			(at 93.98 41.2246 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4"
+					(page "8")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 226.06 53.34)
+		(size 30.48 86.36)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "e4d55956-e40a-46ac-9b1e-3f244e45aa14")
+		(property "Sheetname" "Conn_Out"
+			(at 226.06 52.6284 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Conn_Out.kicad_sch"
+			(at 226.06 140.2846 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "+24V_PUMP_FILT_NEG" input
+			(at 226.06 96.52 180)
+			(uuid "28a3be95-6f24-4ee6-a03d-d967a37e6994")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "+24V_PUMP_FILT_POS" input
+			(at 226.06 93.98 180)
+			(uuid "413422cb-4c8a-46c7-8344-ce438ca17107")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL_A1" input
+			(at 226.06 119.38 180)
+			(uuid "c4291d88-70a1-439a-9b1c-3862957fe328")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL_A2" input
+			(at 226.06 121.92 180)
+			(uuid "6ef8ced0-f04f-4d25-82d8-5d4bf54b389c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL_B1" input
+			(at 226.06 125.73 180)
+			(uuid "c07af32a-f23e-447d-8d34-977395aea520")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "COIL_B2" input
+			(at 226.06 128.27 180)
+			(uuid "5bb7fbf0-c577-4b6b-9c5d-0f578c131dd0")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEATER_NEG" input
+			(at 226.06 62.23 180)
+			(uuid "7719d701-f12d-4196-ae67-32c3cd4741a3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEATER_POS" input
+			(at 226.06 59.69 180)
+			(uuid "fe25ae00-5eff-4699-9aa6-09a6818ef108")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "PUMP_SPEED" input
+			(at 226.06 101.6 180)
+			(uuid "45488429-ce3b-42dc-aedc-8ee0bc546736")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4"
+					(page "12")
+				)
+			)
+		)
+	)
+	(sheet_instances
+		(path "/"
+			(page "1")
+		)
+	)
+	(embedded_fonts no)
+)

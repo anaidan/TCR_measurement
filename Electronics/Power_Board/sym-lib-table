@@ -1,0 +1,4 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "TCR_Measurement")(type "KiCad")(uri "${KIPRJMOD}/../../../kicad_libs/TCR_Measurement/TCR_Measurement.kicad_sym")(options "")(descr "TCR Measurement project symbols"))
+)

@@ -1,0 +1,38 @@
+
+
+REQ-001:
+  title: "DUT resistance measurement full-scale range"
+
+REQ-002:
+  title: "DUT resistance measurement accuracy"
+
+REQ-003:
+  title: "DUT resistance measurement resolution"
+
+REQ-004:
+  title: "DUT resistance measurement SNR"
+
+REQ-005:
+  title: "DUT temperature measurement full-scale range"
+
+REQ-006:
+  title: "DUT temperature measurement accuracy"
+
+REQ-007:
+  title: "DUT temperature measurement resolution"
+
+REQ-008:
+  title: "DUT temperature measurement SNR"
+
+REQ-009:
+  title: "Environmental temperature full-scale range"
+
+REQ-010:
+  title: "Environmental temperature stead-state ripple"
+
+REQ-011:
+  title: "Environmental temperature settle time"
+
+REQ-006:
+  title: "Total power consumption"
+

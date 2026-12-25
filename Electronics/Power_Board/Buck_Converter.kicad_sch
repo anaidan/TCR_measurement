@@ -1,0 +1,631 @@
+(kicad_sch
+	(version 20260306)
+	(generator "eeschema")
+	(generator_version "10.0")
+	(uuid "44e8b57d-a24f-45ac-899b-18116713801e")
+	(paper "A4")
+	(lib_symbols)
+	(junction
+		(at 50.8 81.28)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ea06e170-21f7-441f-964f-c922fafddee4")
+	)
+	(wire
+		(pts
+			(xy 100.33 81.28) (xy 124.46 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "0f3fc434-3a37-4bf6-a5df-3c3c93f7dc40")
+	)
+	(wire
+		(pts
+			(xy 114.3 85.09) (xy 124.46 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "191924c8-1ead-4552-8fc6-34e1399857f9")
+	)
+	(bus
+		(pts
+			(xy 50.8 81.28) (xy 68.58 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "232fd89f-4445-417c-b625-cb5877e69daf")
+	)
+	(wire
+		(pts
+			(xy 44.45 85.09) (xy 68.58 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "27cfe998-e844-4cc5-80b7-8807971e41f9")
+	)
+	(bus
+		(pts
+			(xy 44.45 81.28) (xy 50.8 81.28)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "44d9c0c3-c409-4579-8202-6de89c8824d3")
+	)
+	(wire
+		(pts
+			(xy 154.94 82.55) (xy 173.99 82.55)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "4a727300-92de-40b9-b708-83af302b6128")
+	)
+	(bus
+		(pts
+			(xy 50.8 72.39) (xy 173.99 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5dd7e8d6-2af4-4ba8-90b0-c0c7b4b4fe53")
+	)
+	(wire
+		(pts
+			(xy 44.45 92.71) (xy 114.3 92.71)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "5e3c5608-ed40-4f6c-808e-01e6843a72e3")
+	)
+	(wire
+		(pts
+			(xy 212.09 80.01) (xy 222.25 80.01)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "63a579dd-0c61-4b6d-a182-43729a367553")
+	)
+	(wire
+		(pts
+			(xy 44.45 99.06) (xy 173.99 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "7e716bac-50ec-4df4-8fa2-76ccfa089941")
+	)
+	(wire
+		(pts
+			(xy 44.45 96.52) (xy 173.99 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81802492-badc-4293-91e5-62f02ee1455a")
+	)
+	(wire
+		(pts
+			(xy 114.3 92.71) (xy 114.3 85.09)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9130647d-0f70-42f4-99fd-7e6246ca3e46")
+	)
+	(wire
+		(pts
+			(xy 252.73 82.55) (xy 262.89 82.55)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "99552746-8f98-4d91-92ee-46401358baa8")
+	)
+	(bus
+		(pts
+			(xy 50.8 81.28) (xy 50.8 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ad78bca3-c894-4ee8-8f5f-6fbf1320157c")
+	)
+	(wire
+		(pts
+			(xy 252.73 80.01) (xy 262.89 80.01)
+		)
+		(stroke
+			(width 0.508)
+			(type default)
+			(color 255 0 0 1)
+		)
+		(uuid "d300180c-4d97-48da-bded-10ea7bbda5a2")
+	)
+	(wire
+		(pts
+			(xy 44.45 104.14) (xy 173.99 104.14)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "efb22ac3-3506-4b9a-9400-f2a1bb1768b7")
+	)
+	(wire
+		(pts
+			(xy 212.09 96.52) (xy 232.41 96.52)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd710291-9841-4c91-b009-1a406b51cea4")
+	)
+	(hierarchical_label "HEATER_NEG"
+		(shape output)
+		(at 262.89 82.55 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "075fa6d9-c803-4116-9f09-f85dac69b0b3")
+	)
+	(hierarchical_label "BUCK_LOAD_SW_EN"
+		(shape input)
+		(at 44.45 99.06 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "1e45f881-ca52-4ce3-b465-dda4cd6ad9ff")
+	)
+	(hierarchical_label "nCS_BUCK_OUT_TELEM"
+		(shape input)
+		(at 44.45 104.14 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "3007bab3-2d40-4f11-82f1-1a73bf58fadf")
+	)
+	(hierarchical_label "OCP_LATCH_MODE"
+		(shape input)
+		(at 44.45 96.52 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "49d33ef7-8a61-4014-a117-c109d5c0a9e9")
+	)
+	(hierarchical_label "SPI_SHARED{SPI}"
+		(shape bidirectional)
+		(at 44.45 81.28 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5592ba9f-e08b-4ca8-a2bb-5b1c8c4f6753")
+	)
+	(hierarchical_label "HEATER_POS"
+		(shape output)
+		(at 262.89 80.01 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "6011ff88-cd19-4d86-8264-cca41bbadcfc")
+	)
+	(hierarchical_label "nCS_BUCK_VOUT_DAC"
+		(shape input)
+		(at 44.45 85.09 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "8305d7cb-9fc6-4967-8dc6-a5f79d49adb2")
+	)
+	(hierarchical_label "BUCK_OCP"
+		(shape output)
+		(at 232.41 96.52 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "cbe0957e-49e0-4187-a5e1-6ca348f21519")
+	)
+	(hierarchical_label "BUCK_HB_EN"
+		(shape input)
+		(at 44.45 92.71 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "ccba04b6-db81-4848-93c5-0e86634bbb02")
+	)
+	(sheet
+		(at 124.46 77.978)
+		(size 30.48 9.906)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "34a89be7-9437-4ef0-9362-aad3ae480319")
+		(property "Sheetname" "Power_Stage"
+			(at 124.46 77.2664 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Power_Stage.kicad_sch"
+			(at 124.46 88.4686 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PWM" input
+			(at 124.46 81.28 180)
+			(uuid "5ecd535c-8e47-4826-b26f-153309944493")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "EN" input
+			(at 124.46 85.09 180)
+			(uuid "a136cb5c-233d-4390-8e82-7f7b6c9d18b3")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUCK_OUT" output
+			(at 154.94 82.55 0)
+			(uuid "5f456c18-1661-4b66-8af1-475a651d3e35")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/ccceb22b-3cce-4aae-9b54-3649033e74ee"
+					(page "7")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 68.58 77.216)
+		(size 31.75 10.922)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "4484e00b-98c3-4224-bf03-ad2198e480e6")
+		(property "Sheetname" "Buck_Vco"
+			(at 68.58 76.5044 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "BUCK_VCO.kicad_sch"
+			(at 68.58 88.7226 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "PWM_OUT" output
+			(at 100.33 81.28 0)
+			(uuid "d74754f9-88b1-4353-b9df-887e898810da")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "SPI_SHARED{SPI}" input
+			(at 68.58 81.28 180)
+			(uuid "012bc4a3-5efb-41c7-96e9-7a116b25564c")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nCS_BUCK_VOUT_DAC" input
+			(at 68.58 85.09 180)
+			(uuid "55cd37ab-1601-4aa0-8bc1-eecc5d66e75b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/ccceb22b-3cce-4aae-9b54-3649033e74ee"
+					(page "9")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 222.25 77.47)
+		(size 30.48 7.62)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "50f78bc2-940a-41f5-9bb4-0d1d20e68a33")
+		(property "Sheetname" "Buck_CM_Filter"
+			(at 222.25 76.7584 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "Buck_CM_Filter.kicad_sch"
+			(at 222.25 85.6746 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "LOAD_SW_OUT" input
+			(at 222.25 80.01 180)
+			(uuid "204ce1eb-04d6-4fd3-a4ed-e51368ff2bdd")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "HEATER_NEG" output
+			(at 252.73 80.01 0)
+			(uuid "205eb093-538e-497d-bebb-32cc645ac247")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "HEATER_POS" output
+			(at 252.73 82.55 0)
+			(uuid "859cce5b-be8b-436d-8cad-3c077cd80465")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/ccceb22b-3cce-4aae-9b54-3649033e74ee"
+					(page "11")
+				)
+			)
+		)
+	)
+	(sheet
+		(at 173.99 67.31)
+		(size 38.1 40.64)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(stroke
+			(width 0.1524)
+			(type solid)
+		)
+		(fill
+			(color 0 0 0 0)
+		)
+		(uuid "fcf5fc8c-e0cf-4649-8b11-6c3552143719")
+		(property "Sheetname" "E_Fuse"
+			(at 173.99 66.5984 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left bottom)
+			)
+		)
+		(property "Sheetfile" "E_Fuse.kicad_sch"
+			(at 173.99 108.2806 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left top)
+			)
+		)
+		(pin "OCP_LATCH_MODE" input
+			(at 173.99 96.52 180)
+			(uuid "53593a91-1e1d-453c-85fa-8aa5ad57b477")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "LOAD_SW_OUT" output
+			(at 212.09 80.01 0)
+			(uuid "f94231e3-17f4-442e-b202-ceec0adc56f8")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "LOAD_SW_IN" input
+			(at 173.99 82.55 180)
+			(uuid "90441383-6cf4-4468-adec-eedbafc77921")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "SPI_SHARED{SPI}" input
+			(at 173.99 72.39 180)
+			(uuid "a3fbb28a-cf35-42c9-a601-a6f7293563f9")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUCK_LOAD_SW_EN" input
+			(at 173.99 99.06 180)
+			(uuid "e994ed48-c015-4997-9f42-8426f84c94df")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "BUCK_OCP" output
+			(at 212.09 96.52 0)
+			(uuid "88379984-d4ab-4e8b-bd53-c63d2c3af523")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "nCS_BUCK_OUT_TELEM" input
+			(at 173.99 104.14 180)
+			(uuid "2bcb9c2e-565d-4d2b-870f-01407f409d17")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/ccceb22b-3cce-4aae-9b54-3649033e74ee"
+					(page "10")
+				)
+			)
+		)
+	)
+)
