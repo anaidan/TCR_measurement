@@ -2217,7 +2217,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-3-5.08_1x03_P5.08mm_Horizontal"
 			(at 120.65 76.2 0)
 			(hide yes)
 			(show_name no)
@@ -2455,7 +2455,7 @@
 				)
 			)
 		)
-		(property "Footprint" "TCR_Measurement:Laird_CM3440Z171R-10"
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-10-5.08_1x10_P5.08mm_Horizontal"
 			(at 162.56 101.6 0)
 			(hide yes)
 			(show_name no)
@@ -2560,7 +2560,7 @@
 				)
 			)
 		)
-		(property "Footprint" ""
+		(property "Footprint" "TerminalBlock_Phoenix:TerminalBlock_Phoenix_MKDS-1,5-2-5.08_1x02_P5.08mm_Horizontal"
 			(at 121.92 109.22 0)
 			(hide yes)
 			(show_name no)
