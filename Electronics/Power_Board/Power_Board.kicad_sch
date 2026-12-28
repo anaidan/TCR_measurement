@@ -342,26 +342,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 127) (xy 93.98 127)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2320d8a4-82e8-40c9-b36f-bdd4c78c7744")
-	)
-	(wire
-		(pts
-			(xy 78.74 99.06) (xy 93.98 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "2888f39f-edb4-4aca-a435-e5254fea6c08")
-	)
-	(wire
-		(pts
 			(xy 149.86 69.85) (xy 165.1 69.85)
 		)
 		(stroke
@@ -370,25 +350,15 @@
 		)
 		(uuid "2a0251d4-8761-474a-b73c-cd69092c279d")
 	)
-	(wire
+	(bus
 		(pts
-			(xy 78.74 93.98) (xy 93.98 93.98)
+			(xy 149.86 74.93) (xy 165.1 74.93)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "31661843-9a81-4229-8717-2dc1f5a41cf2")
-	)
-	(wire
-		(pts
-			(xy 149.86 63.5) (xy 165.1 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33c96a59-959a-4d6a-acda-22f05888fbe3")
+		(uuid "2fb0c888-8495-43e2-b038-4f343eecbf61")
 	)
 	(bus
 		(pts
@@ -409,16 +379,6 @@
 			(type default)
 		)
 		(uuid "4b5119c1-4bfc-4013-9341-540ad7133bc4")
-	)
-	(wire
-		(pts
-			(xy 78.74 120.65) (xy 93.98 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "5261eeb3-90a8-4577-9833-4c3724e80031")
 	)
 	(wire
 		(pts
@@ -492,6 +452,16 @@
 	)
 	(bus
 		(pts
+			(xy 158.75 99.06) (xy 166.37 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "799a50ce-9bcc-46ba-84d1-54dac0abbc60")
+	)
+	(bus
+		(pts
 			(xy 157.48 95.25) (xy 166.37 95.25)
 		)
 		(stroke
@@ -509,16 +479,6 @@
 			(type default)
 		)
 		(uuid "7cc27a6c-55b9-44bb-9823-41466e2760ad")
-	)
-	(wire
-		(pts
-			(xy 149.86 99.06) (xy 166.37 99.06)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "7f1419b5-14af-41b8-b71b-7e3cd34d2811")
 	)
 	(bus
 		(pts
@@ -539,26 +499,6 @@
 			(type default)
 		)
 		(uuid "84e2e01d-6c7c-45c4-888c-b0aa98a930e3")
-	)
-	(wire
-		(pts
-			(xy 78.74 118.11) (xy 93.98 118.11)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8d9d346b-a280-4f64-9af9-5b5381097856")
-	)
-	(wire
-		(pts
-			(xy 78.74 66.04) (xy 93.98 66.04)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8ead277c-7b1e-43a6-880c-e78c9c385515")
 	)
 	(wire
 		(pts
@@ -589,6 +529,16 @@
 			(type default)
 		)
 		(uuid "9b9b857b-5b61-47fd-8c9f-c3f51b978947")
+	)
+	(bus
+		(pts
+			(xy 78.74 71.12) (xy 93.98 71.12)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "9e3bbd91-d676-4b1b-b0ff-6bf3c1da543d")
 	)
 	(wire
 		(pts
@@ -672,16 +622,6 @@
 	)
 	(wire
 		(pts
-			(xy 78.74 63.5) (xy 93.98 63.5)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "cb73b499-97ef-45c4-977c-d4898a94776d")
-	)
-	(wire
-		(pts
 			(xy 127 36.83) (xy 137.16 36.83)
 		)
 		(stroke
@@ -690,15 +630,35 @@
 		)
 		(uuid "d036e073-a91f-4212-b0b3-eb555a5a3983")
 	)
-	(wire
+	(bus
 		(pts
-			(xy 149.86 66.04) (xy 165.1 66.04)
+			(xy 78.74 123.19) (xy 93.98 123.19)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "e87e627c-84cc-4542-82ab-85a0b8a3e826")
+		(uuid "ddc501ae-5406-4487-b0e2-7695317fd864")
+	)
+	(label "nCS"
+		(at 156.21 74.93 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8bd92370-6d2a-4b47-b62d-b1117e2e83ca")
+	)
+	(label "nCS"
+		(at 158.75 99.06 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left bottom)
+		)
+		(uuid "8e93139a-7e7d-4d7f-9864-6442c3e2ec8f")
 	)
 	(symbol
 		(lib_id "power:+5V")
@@ -1009,9 +969,9 @@
 				(justify right)
 			)
 		)
-		(pin "nCS_PUMP_SPEED_DAC" input
+		(pin "nCS" input
 			(at 166.37 99.06 180)
-			(uuid "33cf6957-7003-4f2a-9670-4f6f4e4eaef5")
+			(uuid "dc214fdd-4d76-4c3f-a5c2-81e25fef9569")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1155,109 +1115,39 @@
 				(justify right)
 			)
 		)
-		(pin "nCS_BUCK_OUT_TELEM" input
-			(at 149.86 66.04 0)
-			(uuid "10f2b1ec-8f27-4180-9f35-7629ed55e45a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "nCS_PUMP_SPEED_DAC" input
-			(at 149.86 99.06 0)
-			(uuid "eb4f8c70-b7bb-4684-8e7c-0f385cc48aa1")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "nCS_BUCK_VOUT_DAC" input
-			(at 149.86 63.5 0)
-			(uuid "a096ad0c-d4f6-43dc-b2fc-9450ed461d0e")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "STEPPER_STEP_ISO" input
-			(at 93.98 127 180)
-			(uuid "8aef5673-3f4c-4653-8789-c4afc7b0235c")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "STEPPER_UART_RX_ISO" input
-			(at 93.98 120.65 180)
-			(uuid "d4cd5852-ee9c-4c1f-8478-b0efbb74f097")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "STEPPER_UART_TX_ISO" input
-			(at 93.98 118.11 180)
-			(uuid "de474293-d7b4-4e49-93b5-0b32d4e16558")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "nCS_IO_EXPANDER_ISO" input
-			(at 93.98 93.98 180)
-			(uuid "488f27b0-bdae-4a7f-90f4-2d4150d2bc24")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "nCS_BUCK_OUT_TELEM_ISO" input
-			(at 93.98 66.04 180)
-			(uuid "d61a8c7f-7c35-4311-91f0-38fac0cf6af5")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "nCS_BUCK_VOUT_DAC_ISO" input
-			(at 93.98 63.5 180)
-			(uuid "dbb1178e-6890-4620-b148-0cb4271e46b8")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "nCS_PUMP_SPEED_DAC_ISO" input
-			(at 93.98 99.06 180)
-			(uuid "5855d3ae-a256-4902-825c-3e64d66212e0")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "SPI_SHARED_ISO{SPI}" input
 			(at 93.98 76.2 180)
 			(uuid "d2b23cc5-f7f5-480c-9420-694b4210747e")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nCS_ISO" input
+			(at 93.98 71.12 180)
+			(uuid "adcda5b7-6a2c-4e8d-bf8a-89e81121860b")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(pin "nCS" output
+			(at 149.86 74.93 0)
+			(uuid "01ed8aec-ee12-4cdb-a9e3-95d072bcfecf")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STEPPER_CTRL_ISO" input
+			(at 93.98 123.19 180)
+			(uuid "47f026ca-c9f0-4b37-b9a2-61cf95f2a670")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1311,46 +1201,6 @@
 				(justify left top)
 			)
 		)
-		(pin "nCS_BUCK_OUT_TELEM_ISO" output
-			(at 78.74 66.04 0)
-			(uuid "8da6e47f-66e7-4a1b-add0-25f6cae7a04f")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "nCS_BUCK_VOUT_DAC_ISO" output
-			(at 78.74 63.5 0)
-			(uuid "74f1cd97-5fe4-4707-a83f-8a2bf8b6eae9")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "nCS_IO_EXPANDER_ISO" output
-			(at 78.74 93.98 0)
-			(uuid "33c77788-8dc2-4d47-adea-05ae37270a5a")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "nCS_PUMP_SPEED_DAC_ISO" output
-			(at 78.74 99.06 0)
-			(uuid "b72d9bd1-d1bc-41b4-a261-86c7f01d0b02")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "SPI_SHARED_ISO{SPI}" output
 			(at 78.74 76.2 0)
 			(uuid "c45d726d-20a8-41df-b4d8-3e28fc712c97")
@@ -1361,39 +1211,29 @@
 				(justify right)
 			)
 		)
-		(pin "STEPPER_STEP_ISO" output
-			(at 78.74 127 0)
-			(uuid "d210a290-3844-4b5e-b9a6-a1b5ee77aeab")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "STEPPER_UART_RX_ISO" output
-			(at 78.74 120.65 0)
-			(uuid "2e1425a2-31ab-4492-9718-c341e3a7c678")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(pin "STEPPER_UART_TX_ISO" output
-			(at 78.74 118.11 0)
-			(uuid "49204f4c-1c4c-484a-b5ce-61e3cfd3b170")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
 		(pin "+24V_OUT" output
 			(at 78.74 58.42 0)
 			(uuid "b2d082a9-5f73-4270-bd44-22707aac27ef")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "nCS_ISO" output
+			(at 78.74 71.12 0)
+			(uuid "5486d032-2f6f-45f1-bb9e-1a89136038c2")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(pin "STEPPER_CTRL_ISO" output
+			(at 78.74 123.19 0)
+			(uuid "0c17d128-3f39-4d2e-ba69-d6fee6cb66bc")
 			(effects
 				(font
 					(size 1.27 1.27)
@@ -1623,26 +1463,6 @@
 				(justify left)
 			)
 		)
-		(pin "nCS_BUCK_VOUT_DAC" input
-			(at 165.1 63.5 180)
-			(uuid "bf08c5b7-823f-4236-a91b-952977819138")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(pin "nCS_BUCK_OUT_TELEM" input
-			(at 165.1 66.04 180)
-			(uuid "2215be64-70fe-4477-9e53-48bab4bb6e9b")
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
 		(pin "BUCK_OCP" output
 			(at 165.1 72.39 180)
 			(uuid "3112a4c4-5f59-4dde-8c32-ac95e01929b2")
@@ -1661,6 +1481,16 @@
 					(size 1.27 1.27)
 				)
 				(justify right)
+			)
+		)
+		(pin "nCS" input
+			(at 165.1 74.93 180)
+			(uuid "d7d8ddf4-4b52-4d0c-869c-26ab1ce61f35")
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
 			)
 		)
 		(instances
