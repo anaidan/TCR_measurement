@@ -2356,423 +2356,6 @@
 			)
 			(embedded_fonts no)
 		)
-		(symbol "power:+12V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+12V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+12V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+12V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+12V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+24V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+24V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+24V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+24V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+24V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
-		(symbol "power:+5V"
-			(power global)
-			(pin_numbers
-				(hide yes)
-			)
-			(pin_names
-				(offset 0)
-				(hide yes)
-			)
-			(exclude_from_sim no)
-			(in_bom yes)
-			(on_board yes)
-			(in_pos_files yes)
-			(duplicate_pin_numbers_are_jumpers no)
-			(property "Reference" "#PWR"
-				(at 0 -3.81 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Value" "+5V"
-				(at 0 3.556 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Footprint" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Datasheet" ""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "Description" "Power symbol creates a global label with name \"+5V\""
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(property "ki_keywords" "global power"
-				(at 0 0 0)
-				(show_name no)
-				(do_not_autoplace no)
-				(hide yes)
-				(effects
-					(font
-						(size 1.27 1.27)
-					)
-				)
-			)
-			(symbol "+5V_0_1"
-				(polyline
-					(pts
-						(xy -0.762 1.27) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 2.54) (xy 0.762 1.27)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-				(polyline
-					(pts
-						(xy 0 0) (xy 0 2.54)
-					)
-					(stroke
-						(width 0)
-						(type default)
-					)
-					(fill
-						(type none)
-					)
-				)
-			)
-			(symbol "+5V_1_1"
-				(pin power_in line
-					(at 0 0 90)
-					(length 0)
-					(name ""
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-					(number "1"
-						(effects
-							(font
-								(size 1.27 1.27)
-							)
-						)
-					)
-				)
-			)
-			(embedded_fonts no)
-		)
 		(symbol "power:GND"
 			(power global)
 			(pin_numbers
@@ -2890,110 +2473,116 @@
 		)
 	)
 	(junction
-		(at 97.79 116.84)
+		(at 88.9 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "048a5335-bbfc-4e70-8ec0-f8910be082b5")
 	)
 	(junction
-		(at 96.52 67.31)
+		(at 87.63 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "0aa2fbed-4041-41ba-bd64-45df29b58ef5")
 	)
 	(junction
-		(at 224.79 82.55)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "0f763c7a-cefa-40f3-a8dc-2378a6ae1088")
-	)
-	(junction
-		(at 132.08 121.92)
+		(at 123.19 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "265f3dd9-c5a0-4fb5-8767-77d0622c5f7a")
 	)
 	(junction
-		(at 171.45 72.39)
+		(at 162.56 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "35e6ed8a-bd9b-4e11-b4d1-6a0e70546be4")
 	)
 	(junction
-		(at 167.64 72.39)
+		(at 200.66 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "3f091275-e16c-4f5c-ad6a-1cbded314056")
+		(uuid "3f36d740-4478-41aa-857e-a8c04a9159cd")
 	)
 	(junction
-		(at 163.83 121.92)
+		(at 154.94 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "461772ce-44de-4a60-aa0a-ffe8b3a98c2b")
 	)
 	(junction
-		(at 151.13 72.39)
+		(at 142.24 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "60f1bb1b-a6f1-4d50-bb83-a82ed1597705")
 	)
 	(junction
-		(at 172.72 121.92)
+		(at 163.83 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "65bff217-be55-43d5-9420-fed8c94773f8")
 	)
 	(junction
-		(at 109.22 67.31)
+		(at 100.33 67.31)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "6dea9a39-07fd-48c1-906c-ec685f279803")
 	)
 	(junction
-		(at 162.56 72.39)
+		(at 153.67 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "8624e738-e67f-4887-8728-f0a22bc4d09e")
 	)
 	(junction
-		(at 130.81 72.39)
+		(at 66.04 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "89427646-cf04-4a09-984a-527e0a279136")
+	)
+	(junction
+		(at 215.9 91.44)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "993b9750-eb74-4859-8977-1c4a55728ae8")
+	)
+	(junction
+		(at 121.92 72.39)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9a5a7847-0c52-4a59-9eeb-1c0727bd5427")
 	)
 	(junction
-		(at 152.4 121.92)
+		(at 143.51 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "9bc2fb6f-9340-4e31-b5f5-be5e16cba707")
 	)
 	(junction
-		(at 176.53 121.92)
+		(at 172.72 121.92)
 		(diameter 0)
 		(color 0 0 0 0)
-		(uuid "da15165b-5d64-40ba-a0c9-6cbf19a780b1")
+		(uuid "9dd28d76-caef-4b3f-99bf-cc6084bad602")
 	)
 	(junction
-		(at 151.13 85.09)
+		(at 142.24 85.09)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e1d5d16c-18e3-48d3-9eec-b05aa354fca9")
 	)
 	(junction
-		(at 152.4 134.62)
+		(at 143.51 134.62)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "e92a19a6-d476-4342-be7a-99a6b67c502c")
 	)
 	(junction
-		(at 110.49 116.84)
+		(at 101.6 116.84)
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "eec5bf58-fa6f-45c3-81f9-0648d36af33d")
 	)
 	(wire
 		(pts
-			(xy 110.49 116.84) (xy 114.3 116.84)
+			(xy 101.6 116.84) (xy 105.41 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3003,7 +2592,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 72.39) (xy 151.13 72.39)
+			(xy 153.67 72.39) (xy 142.24 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3013,7 +2602,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 72.39) (xy 109.22 67.31)
+			(xy 100.33 72.39) (xy 100.33 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3023,27 +2612,17 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 116.84) (xy 86.36 116.84)
+			(xy 66.04 91.44) (xy 66.04 67.31)
 		)
 		(stroke
 			(width 0)
 			(type default)
 		)
-		(uuid "17177c95-d1bf-41ad-b508-8f957a2b8e3b")
+		(uuid "190cc5ea-b427-42a7-864e-e81c0e25bef8")
 	)
 	(wire
 		(pts
-			(xy 167.64 72.39) (xy 167.64 71.12)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "1cf8e214-90fe-4cd9-b81f-cdcd7e96cf90")
-	)
-	(wire
-		(pts
-			(xy 209.55 72.39) (xy 171.45 72.39)
+			(xy 162.56 72.39) (xy 200.66 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3053,7 +2632,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 127) (xy 129.54 127)
+			(xy 127 127) (xy 120.65 127)
 		)
 		(stroke
 			(width 0)
@@ -3063,7 +2642,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 85.09) (xy 134.62 85.09)
+			(xy 142.24 85.09) (xy 125.73 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3073,7 +2652,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 128.27) (xy 163.83 121.92)
+			(xy 154.94 128.27) (xy 154.94 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3083,7 +2662,17 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 72.39) (xy 109.22 72.39)
+			(xy 66.04 116.84) (xy 66.04 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "315fb333-4dff-4503-8243-e87ea32a9270")
+	)
+	(wire
+		(pts
+			(xy 104.14 72.39) (xy 100.33 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3093,7 +2682,7 @@
 	)
 	(wire
 		(pts
-			(xy 109.22 67.31) (xy 113.03 67.31)
+			(xy 100.33 67.31) (xy 104.14 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3103,7 +2692,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 127) (xy 113.03 128.27)
+			(xy 104.14 127) (xy 104.14 128.27)
 		)
 		(stroke
 			(width 0)
@@ -3113,17 +2702,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 67.31) (xy 85.09 67.31)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "3c195bd3-4f5e-4f7c-99ae-c44f3753cb3a")
-	)
-	(wire
-		(pts
-			(xy 181.61 128.27) (xy 181.61 121.92)
+			(xy 172.72 128.27) (xy 172.72 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3133,7 +2712,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 116.84) (xy 132.08 116.84)
+			(xy 120.65 116.84) (xy 123.19 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3143,7 +2722,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 69.85) (xy 96.52 67.31)
+			(xy 87.63 69.85) (xy 87.63 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3153,7 +2732,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 74.93) (xy 209.55 72.39)
+			(xy 200.66 83.82) (xy 200.66 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3163,7 +2742,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 82.55) (xy 219.71 82.55)
+			(xy 215.9 91.44) (xy 210.82 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3173,17 +2752,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 81.28) (xy 224.79 82.55)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "4da07d39-4aa8-4c9a-a1f9-6df5d1d96eb7")
-	)
-	(wire
-		(pts
-			(xy 181.61 137.16) (xy 181.61 133.35)
+			(xy 172.72 137.16) (xy 172.72 133.35)
 		)
 		(stroke
 			(width 0)
@@ -3193,7 +2762,17 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 77.47) (xy 128.27 77.47)
+			(xy 66.04 67.31) (xy 87.63 67.31)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "56fbcd5b-9939-49e3-8ea2-3ce67e3272be")
+	)
+	(wire
+		(pts
+			(xy 125.73 77.47) (xy 119.38 77.47)
 		)
 		(stroke
 			(width 0)
@@ -3203,27 +2782,7 @@
 	)
 	(wire
 		(pts
-			(xy 167.64 72.39) (xy 171.45 72.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "69f16850-6304-44a9-b8ba-5da21dd1d285")
-	)
-	(wire
-		(pts
-			(xy 176.53 121.92) (xy 176.53 120.65)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "6b038f81-5736-4a5d-8db0-128f7803a802")
-	)
-	(wire
-		(pts
-			(xy 129.54 121.92) (xy 132.08 121.92)
+			(xy 120.65 121.92) (xy 123.19 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3233,7 +2792,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 134.62) (xy 135.89 134.62)
+			(xy 143.51 134.62) (xy 127 134.62)
 		)
 		(stroke
 			(width 0)
@@ -3243,7 +2802,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 121.92) (xy 172.72 128.27)
+			(xy 163.83 121.92) (xy 163.83 128.27)
 		)
 		(stroke
 			(width 0)
@@ -3253,7 +2812,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 72.39) (xy 130.81 72.39)
+			(xy 119.38 72.39) (xy 121.92 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3263,7 +2822,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 93.98) (xy 151.13 96.52)
+			(xy 142.24 93.98) (xy 142.24 96.52)
 		)
 		(stroke
 			(width 0)
@@ -3273,7 +2832,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 67.31) (xy 130.81 67.31)
+			(xy 119.38 67.31) (xy 121.92 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3283,7 +2842,17 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 90.17) (xy 209.55 92.71)
+			(xy 215.9 91.44) (xy 241.3 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "88cdae0d-997e-463b-ac80-740aaef891ab")
+	)
+	(wire
+		(pts
+			(xy 200.66 99.06) (xy 200.66 101.6)
 		)
 		(stroke
 			(width 0)
@@ -3293,7 +2862,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 116.84) (xy 110.49 116.84)
+			(xy 88.9 116.84) (xy 101.6 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3303,7 +2872,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 72.39) (xy 171.45 78.74)
+			(xy 162.56 72.39) (xy 162.56 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3313,7 +2882,7 @@
 	)
 	(wire
 		(pts
-			(xy 111.76 77.47) (xy 111.76 78.74)
+			(xy 102.87 77.47) (xy 102.87 78.74)
 		)
 		(stroke
 			(width 0)
@@ -3323,7 +2892,7 @@
 	)
 	(wire
 		(pts
-			(xy 147.32 72.39) (xy 151.13 72.39)
+			(xy 138.43 72.39) (xy 142.24 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3333,7 +2902,17 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 133.35) (xy 152.4 134.62)
+			(xy 200.66 72.39) (xy 241.3 72.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "a903e358-10f4-41bc-ae0d-816f3033ace6")
+	)
+	(wire
+		(pts
+			(xy 143.51 133.35) (xy 143.51 134.62)
 		)
 		(stroke
 			(width 0)
@@ -3343,7 +2922,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 119.38) (xy 97.79 116.84)
+			(xy 88.9 119.38) (xy 88.9 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3353,7 +2932,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 83.82) (xy 162.56 87.63)
+			(xy 153.67 83.82) (xy 153.67 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3363,7 +2942,17 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 121.92) (xy 152.4 121.92)
+			(xy 57.15 91.44) (xy 66.04 91.44)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "ae8e8236-1645-43b0-96b1-4016593de9ce")
+	)
+	(wire
+		(pts
+			(xy 154.94 121.92) (xy 143.51 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3373,7 +2962,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 121.92) (xy 181.61 121.92)
+			(xy 154.94 121.92) (xy 172.72 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3383,7 +2972,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 72.39) (xy 151.13 76.2)
+			(xy 142.24 72.39) (xy 142.24 76.2)
 		)
 		(stroke
 			(width 0)
@@ -3393,7 +2982,7 @@
 	)
 	(wire
 		(pts
-			(xy 134.62 85.09) (xy 134.62 77.47)
+			(xy 125.73 85.09) (xy 125.73 77.47)
 		)
 		(stroke
 			(width 0)
@@ -3403,7 +2992,7 @@
 	)
 	(wire
 		(pts
-			(xy 97.79 128.27) (xy 97.79 124.46)
+			(xy 88.9 128.27) (xy 88.9 124.46)
 		)
 		(stroke
 			(width 0)
@@ -3413,7 +3002,7 @@
 	)
 	(wire
 		(pts
-			(xy 163.83 133.35) (xy 163.83 137.16)
+			(xy 154.94 133.35) (xy 154.94 137.16)
 		)
 		(stroke
 			(width 0)
@@ -3423,7 +3012,7 @@
 	)
 	(wire
 		(pts
-			(xy 130.81 72.39) (xy 139.7 72.39)
+			(xy 121.92 72.39) (xy 130.81 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3433,7 +3022,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 91.44) (xy 224.79 92.71)
+			(xy 215.9 100.33) (xy 215.9 101.6)
 		)
 		(stroke
 			(width 0)
@@ -3443,7 +3032,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 143.51) (xy 152.4 146.05)
+			(xy 143.51 143.51) (xy 143.51 146.05)
 		)
 		(stroke
 			(width 0)
@@ -3453,7 +3042,7 @@
 	)
 	(wire
 		(pts
-			(xy 171.45 83.82) (xy 171.45 87.63)
+			(xy 162.56 83.82) (xy 162.56 87.63)
 		)
 		(stroke
 			(width 0)
@@ -3463,7 +3052,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 127) (xy 113.03 127)
+			(xy 105.41 127) (xy 104.14 127)
 		)
 		(stroke
 			(width 0)
@@ -3473,7 +3062,7 @@
 	)
 	(wire
 		(pts
-			(xy 113.03 77.47) (xy 111.76 77.47)
+			(xy 104.14 77.47) (xy 102.87 77.47)
 		)
 		(stroke
 			(width 0)
@@ -3483,7 +3072,7 @@
 	)
 	(wire
 		(pts
-			(xy 172.72 133.35) (xy 172.72 137.16)
+			(xy 163.83 133.35) (xy 163.83 137.16)
 		)
 		(stroke
 			(width 0)
@@ -3493,7 +3082,17 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 85.09) (xy 151.13 86.36)
+			(xy 172.72 121.92) (xy 241.3 121.92)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "d7f9edaa-516f-4f53-b72b-8e6f96f1e2b7")
+	)
+	(wire
+		(pts
+			(xy 142.24 85.09) (xy 142.24 86.36)
 		)
 		(stroke
 			(width 0)
@@ -3503,7 +3102,7 @@
 	)
 	(wire
 		(pts
-			(xy 110.49 121.92) (xy 110.49 116.84)
+			(xy 101.6 121.92) (xy 101.6 116.84)
 		)
 		(stroke
 			(width 0)
@@ -3513,7 +3112,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 121.92) (xy 140.97 121.92)
+			(xy 123.19 121.92) (xy 132.08 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3523,7 +3122,7 @@
 	)
 	(wire
 		(pts
-			(xy 224.79 86.36) (xy 224.79 82.55)
+			(xy 215.9 95.25) (xy 215.9 91.44)
 		)
 		(stroke
 			(width 0)
@@ -3533,7 +3132,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 67.31) (xy 109.22 67.31)
+			(xy 87.63 67.31) (xy 100.33 67.31)
 		)
 		(stroke
 			(width 0)
@@ -3543,7 +3142,7 @@
 	)
 	(wire
 		(pts
-			(xy 96.52 78.74) (xy 96.52 74.93)
+			(xy 87.63 78.74) (xy 87.63 74.93)
 		)
 		(stroke
 			(width 0)
@@ -3553,7 +3152,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 72.39) (xy 167.64 72.39)
+			(xy 153.67 72.39) (xy 162.56 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3563,7 +3162,7 @@
 	)
 	(wire
 		(pts
-			(xy 148.59 121.92) (xy 152.4 121.92)
+			(xy 139.7 121.92) (xy 143.51 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3573,7 +3172,7 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 121.92) (xy 152.4 125.73)
+			(xy 143.51 121.92) (xy 143.51 125.73)
 		)
 		(stroke
 			(width 0)
@@ -3583,7 +3182,7 @@
 	)
 	(wire
 		(pts
-			(xy 151.13 83.82) (xy 151.13 85.09)
+			(xy 142.24 83.82) (xy 142.24 85.09)
 		)
 		(stroke
 			(width 0)
@@ -3593,7 +3192,7 @@
 	)
 	(wire
 		(pts
-			(xy 114.3 121.92) (xy 110.49 121.92)
+			(xy 105.41 121.92) (xy 101.6 121.92)
 		)
 		(stroke
 			(width 0)
@@ -3603,7 +3202,17 @@
 	)
 	(wire
 		(pts
-			(xy 152.4 134.62) (xy 152.4 135.89)
+			(xy 66.04 116.84) (xy 88.9 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f5612d20-6f30-49aa-a4ab-33a6b2402472")
+	)
+	(wire
+		(pts
+			(xy 143.51 134.62) (xy 143.51 135.89)
 		)
 		(stroke
 			(width 0)
@@ -3613,7 +3222,7 @@
 	)
 	(wire
 		(pts
-			(xy 162.56 78.74) (xy 162.56 72.39)
+			(xy 153.67 78.74) (xy 153.67 72.39)
 		)
 		(stroke
 			(width 0)
@@ -3623,7 +3232,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 134.62) (xy 135.89 127)
+			(xy 127 134.62) (xy 127 127)
 		)
 		(stroke
 			(width 0)
@@ -3631,86 +3240,53 @@
 		)
 		(uuid "f95d0177-0432-4086-aae2-a673c46ad3c8")
 	)
-	(symbol
-		(lib_id "power:+24V")
-		(at 86.36 116.84 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "059910d0-83eb-4582-b671-e6b47e13dd64")
-		(property "Reference" "#PWR0101"
-			(at 86.36 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+	(hierarchical_label "+24V_IN"
+		(shape output)
+		(at 57.15 91.44 180)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify right)
 		)
-		(property "Value" "+24V"
-			(at 86.36 112.776 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(uuid "6e11bd4a-62b0-4769-be77-23151d7b9bfe")
+	)
+	(hierarchical_label "+12V_OUT"
+		(shape output)
+		(at 241.3 121.92 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(property "Footprint" ""
-			(at 86.36 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(uuid "71c2d237-d0d0-4352-b7dd-90cc06f17759")
+	)
+	(hierarchical_label "+3.3V_REF_OUT"
+		(shape output)
+		(at 241.3 91.44 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(property "Datasheet" ""
-			(at 86.36 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
+		(uuid "a7dac6c9-bd39-4e94-85c7-fab98023eb4a")
+	)
+	(hierarchical_label "+5V_OUT"
+		(shape output)
+		(at 241.3 72.39 0)
+		(effects
+			(font
+				(size 1.27 1.27)
 			)
+			(justify left)
 		)
-		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 86.36 116.84 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "46fb87ec-a3b0-4464-a016-244789619ca9")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0101")
-					(unit 1)
-				)
-			)
-		)
+		(uuid "b3f11235-7b84-4f03-abee-82a4afca45c7")
 	)
 	(symbol
 		(lib_id "TCR_LIB:TYS5040220M-10")
-		(at 143.51 72.39 90)
+		(at 134.62 72.39 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3720,7 +3296,7 @@
 		(dnp no)
 		(uuid "113715af-a0a5-423d-b163-404e703643a4")
 		(property "Reference" "L4"
-			(at 144.272 67.564 90)
+			(at 135.382 67.564 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3730,7 +3306,7 @@
 			)
 		)
 		(property "Value" "TYS5040220M-10"
-			(at 147.828 69.596 90)
+			(at 138.938 69.596 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3740,7 +3316,7 @@
 			)
 		)
 		(property "Footprint" "TCR_Measurement:L_Laird_TYS5040_5x5"
-			(at 143.51 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3751,7 +3327,7 @@
 			)
 		)
 		(property "Datasheet" "https://prod-parts-data.s3.amazonaws.com/TYS50402R2N-10/datasheet/1_TYS50402R2N-10-Laird-datasheet-150755934.pdf"
-			(at 143.51 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3762,7 +3338,7 @@
 			)
 		)
 		(property "Description" "Laird TYS5040 shielded power inductor, 22 uH +/-20%, 1.50 A, 155 mOhm max, 5.0x5.0x4.0 mm"
-			(at 143.51 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3773,7 +3349,7 @@
 			)
 		)
 		(property "Spec_ID" "L-TYS5040-22U-20%-1A5-155M"
-			(at 143.51 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3784,7 +3360,7 @@
 			)
 		)
 		(property "Package" "TYS5040"
-			(at 143.51 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3795,7 +3371,7 @@
 			)
 		)
 		(property "Tolerance" "±20%"
-			(at 143.51 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3806,7 +3382,7 @@
 			)
 		)
 		(property "Current" "1.5A"
-			(at 143.51 74.168 90)
+			(at 134.62 74.168 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3816,7 +3392,7 @@
 			)
 		)
 		(property "DCR" "155mΩ"
-			(at 143.256 76.2 90)
+			(at 134.366 76.2 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -3826,7 +3402,7 @@
 			)
 		)
 		(property "Manufacturer" "Laird"
-			(at 143.51 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3837,7 +3413,7 @@
 			)
 		)
 		(property "MPN" "TYS5040220M-10"
-			(at 143.51 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3848,7 +3424,7 @@
 			)
 		)
 		(property "LCSC" "N/A"
-			(at 143.51 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3859,7 +3435,7 @@
 			)
 		)
 		(property "Stock" "N/A"
-			(at 143.51 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3870,7 +3446,7 @@
 			)
 		)
 		(property "Lifecycle" "In Production"
-			(at 143.51 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3881,7 +3457,7 @@
 			)
 		)
 		(property "Inductance" "22uH"
-			(at 143.51 72.39 0)
+			(at 134.62 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -3908,7 +3484,7 @@
 	)
 	(symbol
 		(lib_id "passives:Database_Ceramic_Capacitors/C-1210-10U-X7R-20%-63V")
-		(at 162.56 81.28 0)
+		(at 153.67 81.28 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -3918,6 +3494,2210 @@
 		(dnp no)
 		(uuid "12fa45f3-cdef-452d-87cc-b0a1c980d5cc")
 		(property "Reference" "C55"
+			(at 155.702 77.724 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 155.702 79.756 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71J106MA12"
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 10uF 63V X7R 1210 ±20%"
+			(at 153.67 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec_ID" "C-1210-10U-X7R-20%-63V"
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1210"
+			(at 158.242 85.344 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 157.734 83.566 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±20%"
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "63V"
+			(at 157.48 81.788 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM32ER71J106MA12L"
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C703129"
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "260"
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "NRND"
+			(at 153.67 81.28 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "bbf9e4ae-02c4-40cb-8853-7dc190e65bea")
+		)
+		(pin "2"
+			(uuid "1420a8f9-55b2-4ae5-b779-3de16b5b4550")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "C55")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 162.56 87.63 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "2531f6e7-aa24-451a-ba86-de451f6187d9")
+		(property "Reference" "#PWR0111"
+			(at 162.56 93.98 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 162.56 91.948 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 162.56 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 162.56 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 162.56 87.63 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c9ee24e5-bcb4-41f8-a998-b5b5735d3442")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "#PWR0111")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 102.87 78.74 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "270b6792-63b2-41a5-942d-cb9a4dcb1598")
+		(property "Reference" "#PWR0104"
+			(at 102.87 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 102.87 83.058 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 102.87 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 102.87 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 102.87 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "403eb89c-315f-411a-96b7-b46253eec0de")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "#PWR0104")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 172.72 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "392988ef-8b14-4ce6-a631-0167e4f87495")
+		(property "Reference" "#PWR0114"
+			(at 172.72 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 172.72 141.478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 172.72 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 172.72 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 172.72 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "32405443-5b39-47d8-b006-1036f0c438c7")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "#PWR0114")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 215.9 101.6 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3dfeae1b-e39e-4f73-9d21-64f2ffc7f7bf")
+		(property "Reference" "#PWR0117"
+			(at 215.9 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 215.9 105.918 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 215.9 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 215.9 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 215.9 101.6 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "4b0f8974-e2df-41f5-ac96-8a44e688d974")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "#PWR0117")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 143.51 146.05 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "3e883432-fdd0-4057-b400-c267850e2704")
+		(property "Reference" "#PWR0107"
+			(at 143.51 152.4 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 143.51 150.368 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 143.51 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 143.51 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 143.51 146.05 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "70b282b7-788d-4213-94fd-e194bb146914")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "#PWR0107")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 104.14 128.27 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "424f3ee0-3d9c-4903-8cd8-c8a5a0efff21")
+		(property "Reference" "#PWR0105"
+			(at 104.14 134.62 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 104.14 132.588 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 104.14 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 104.14 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 104.14 128.27 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "2ccd7216-7204-4959-b07b-a3a029959e5d")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "#PWR0105")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 142.24 96.52 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4526e286-7b7e-4694-8321-ee4f9ac176f6")
+		(property "Reference" "#PWR0106"
+			(at 142.24 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 142.24 100.838 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 142.24 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 142.24 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 142.24 96.52 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "656bc4f4-a014-4a04-8b1c-6a8fad4d0520")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "#PWR0106")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "passives:Database_Resistors_0.1pct/R-0603-118K-0.1%-0.1W-75V-25ppm")
+		(at 142.24 80.01 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "456a2271-259f-4903-8143-8e09a53cb8c4")
+		(property "Reference" "R16"
+			(at 144.018 77.216 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "118k"
+			(at 144.018 79.248 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 140.462 80.01 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/PYu-RT_1-to-0.01_RoHS_L"
+			(at 142.24 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 118k 0.1% 0603 Thin Film 0.1W 75V 25ppm"
+			(at 142.24 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec_ID" "R-0603-118K-0.1%-0.1W-75V-25ppm"
+			(at 142.24 80.01 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 146.558 83.312 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "0.1%"
+			(at 146.304 81.28 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W (1/10W)"
+			(at 142.24 80.01 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "75V"
+			(at 142.24 80.01 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "+/-25ppm/C"
+			(at 142.24 80.01 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 142.24 80.01 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RT0603BRD07118KL"
+			(at 142.24 80.01 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt_MPNs" "TNPW0603118KBEEA; ERA-3AEB1183V"
+			(at 142.24 80.01 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sources" "3"
+			(at 142.24 80.01 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "a70e6f78-ea73-4828-afa9-2df495abb83f")
+		)
+		(pin "2"
+			(uuid "0a5330a0-50cf-4566-bd02-46ac0d5e46a8")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "R16")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "passives:Database_Ceramic_Capacitors/C-0603-2U2-X5R-20%-50V")
+		(at 87.63 72.39 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "4f78f05e-88c8-44e3-ab78-2188d9cebef5")
+		(property "Reference" "C51"
+			(at 90.17 70.104 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.2u"
+			(at 90.17 71.882 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 87.63 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM188R61H225ME11"
+			(at 87.63 72.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 2.2uF 50V X5R 0603 ±20%"
+			(at 87.63 82.55 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec_ID" "C-0603-2U2-X5R-20%-50V"
+			(at 87.63 72.39 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 92.71 77.978 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 91.948 75.946 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±20%"
+			(at 87.63 72.39 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 91.948 73.914 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 87.63 72.39 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61H225ME11D"
+			(at 87.63 72.39 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C668357"
+			(at 87.63 72.39 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "3490"
+			(at 87.63 72.39 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "In Production"
+			(at 87.63 72.39 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "54ef3c0b-1de7-437d-aabe-1a0acc317df2")
+		)
+		(pin "1"
+			(uuid "2bf58346-558c-4a6a-ab8e-a326876f041b")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "C51")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "passives:Database_Ceramic_Capacitors/C-0603-100N-X7R-10%-100V")
+		(at 121.92 69.85 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "51905acb-26f1-4984-950b-1dedca9c86e6")
+		(property "Reference" "C53"
+			(at 123.698 63.5 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 123.698 65.532 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 121.92 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM188R72A104KA35"
+			(at 121.92 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 100nF 100V X7R 0603 ±10%"
+			(at 121.92 80.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec_ID" "C-0603-100N-X7R-10%-100V"
+			(at 121.92 69.85 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 126.492 71.12 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 125.984 69.342 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 121.92 69.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "100V"
+			(at 126.238 67.564 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 121.92 69.85 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R72A104KA35D"
+			(at 121.92 69.85 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C77058"
+			(at 121.92 69.85 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "37613"
+			(at 121.92 69.85 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "In Production"
+			(at 121.92 69.85 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "c35dd497-1774-4b61-b2a3-c8fe5c8b97d8")
+		)
+		(pin "2"
+			(uuid "9f2ea4d5-8ce6-4a51-a470-debe7432eb4c")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "C53")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "passives:Database_Resistors_0.1pct/R-0603-309K-0.1%-0.1W-75V-25ppm")
+		(at 143.51 129.54 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5c2e78a9-2b5d-40b1-88e5-a520828ebb01")
+		(property "Reference" "R18"
+			(at 149.098 126.492 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "309k"
+			(at 150.114 128.524 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 145.288 129.54 90)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/PYu-RT_1-to-0.01_RoHS_L"
+			(at 143.51 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "RES 309k 0.1% 0603 Thin Film 0.1W 75V 25ppm"
+			(at 143.51 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec_ID" "R-0603-309K-0.1%-0.1W-75V-25ppm"
+			(at 143.51 129.54 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 147.828 132.588 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "0.1%"
+			(at 147.574 130.556 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W (1/10W)"
+			(at 143.51 129.54 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "75V"
+			(at 143.51 129.54 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "+/-25ppm/C"
+			(at 143.51 129.54 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 143.51 129.54 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RT0603BRD07309KL"
+			(at 143.51 129.54 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt_MPNs" "TNPW0603309KBEEA; ERA-3AEB3093V"
+			(at 143.51 129.54 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sources" "3"
+			(at 143.51 129.54 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "97eecdaf-3e36-4474-a452-b0c488d1defd")
+		)
+		(pin "2"
+			(uuid "cd86daeb-b42d-4f42-9e11-f6847c20e213")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "R18")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "passives:Database_Ceramic_Capacitors/C-1210-10U-X7R-20%-63V")
+		(at 215.9 97.79 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "5f3da89b-6c25-449c-9745-d94c1738766f")
+		(property "Reference" "C60"
+			(at 217.932 94.234 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 217.932 96.266 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 215.9 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71J106MA12"
+			(at 215.9 97.79 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 10uF 63V X7R 1210 ±20%"
+			(at 215.9 107.95 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec_ID" "C-1210-10U-X7R-20%-63V"
+			(at 215.9 97.79 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1210"
+			(at 220.472 101.854 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 219.964 100.076 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±20%"
+			(at 215.9 97.79 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "63V"
+			(at 219.71 98.298 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 215.9 97.79 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM32ER71J106MA12L"
+			(at 215.9 97.79 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C703129"
+			(at 215.9 97.79 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "260"
+			(at 215.9 97.79 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "NRND"
+			(at 215.9 97.79 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "836a449b-c500-4df5-8aca-9e2b01047142")
+		)
+		(pin "2"
+			(uuid "67d1a178-eb0d-4d7e-bacc-1f6453ba9483")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "C60")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 163.83 137.16 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "640d8358-3abc-4e0d-beb4-29d7513eb93d")
+		(property "Reference" "#PWR0112"
+			(at 163.83 143.51 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 163.83 141.478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 163.83 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 163.83 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 163.83 137.16 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5a95da98-0b69-45fd-9103-671f489460da")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "#PWR0112")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "passives:Database_Ceramic_Capacitors/C-0603-100N-X7R-10%-100V")
+		(at 123.19 119.38 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "7267a647-cd30-4c98-972d-cdb5d14f6189")
+		(property "Reference" "C54"
+			(at 124.968 113.03 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "100n"
+			(at 124.968 115.062 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 123.19 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM188R72A104KA35"
+			(at 123.19 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 100nF 100V X7R 0603 ±10%"
+			(at 123.19 129.54 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec_ID" "C-0603-100N-X7R-10%-100V"
+			(at 123.19 119.38 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 127.762 120.65 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 127.254 118.872 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±10%"
+			(at 123.19 119.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "100V"
+			(at 127.508 117.094 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 123.19 119.38 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R72A104KA35D"
+			(at 123.19 119.38 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C77058"
+			(at 123.19 119.38 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "37613"
+			(at 123.19 119.38 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "In Production"
+			(at 123.19 119.38 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "747f88a3-126b-4421-a29c-9093fe8cec94")
+		)
+		(pin "2"
+			(uuid "d40a9da4-8328-4140-8c4f-e1eed74011bb")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "C54")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "passives:Database_Ceramic_Capacitors/C-1210-10U-X7R-20%-63V")
+		(at 154.94 130.81 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "72ba1563-0dd1-4bd4-a4b6-1530a4ef2f7f")
+		(property "Reference" "C56"
+			(at 156.972 127.254 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "10u"
+			(at 156.972 129.286 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
+			(at 154.94 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71J106MA12"
+			(at 154.94 130.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 10uF 63V X7R 1210 ±20%"
+			(at 154.94 140.97 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec_ID" "C-1210-10U-X7R-20%-63V"
+			(at 154.94 130.81 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "1210"
+			(at 159.512 134.874 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X7R"
+			(at 159.004 133.096 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±20%"
+			(at 154.94 130.81 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "63V"
+			(at 158.75 131.318 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 154.94 130.81 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM32ER71J106MA12L"
+			(at 154.94 130.81 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C703129"
+			(at 154.94 130.81 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "260"
+			(at 154.94 130.81 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "NRND"
+			(at 154.94 130.81 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "75b896d8-2ccc-435d-9589-916863914ef0")
+		)
+		(pin "2"
+			(uuid "d88290cf-c2cb-412c-9f3a-39d19335959a")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "C56")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "power:GND")
+		(at 87.63 78.74 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "83147ffc-ca0d-46c0-af17-e0d868badd2d")
+		(property "Reference" "#PWR0102"
+			(at 87.63 85.09 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "GND"
+			(at 87.63 83.058 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 87.63 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" ""
+			(at 87.63 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
+			(at 87.63 78.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "5340b23b-be3b-42a8-a756-2b0a6c3d7d62")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "#PWR0102")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "passives:Database_Ceramic_Capacitors/C-1210-10U-X7R-20%-63V")
+		(at 162.56 81.28 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "86b0d422-39b1-43d1-aa85-7c129ab971c5")
+		(property "Reference" "C57"
 			(at 164.592 77.724 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4080,23 +5860,23 @@
 			)
 		)
 		(pin "1"
-			(uuid "bbf9e4ae-02c4-40cb-8853-7dc190e65bea")
+			(uuid "b5bb7709-be34-4ddd-9dbd-31c42062c262")
 		)
 		(pin "2"
-			(uuid "1420a8f9-55b2-4ae5-b779-3de16b5b4550")
+			(uuid "2d121e30-8592-4d45-b9d1-f10f506855b1")
 		)
 		(instances
 			(project "Power_Board"
 				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "C55")
+					(reference "C57")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 171.45 87.63 0)
+		(lib_id "TCR_LIB:LMR54406DBVR")
+		(at 111.76 72.39 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -4104,9 +5884,30 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "2531f6e7-aa24-451a-ba86-de451f6187d9")
-		(property "Reference" "#PWR0111"
-			(at 171.45 93.98 0)
+		(fields_autoplaced yes)
+		(uuid "921eaf6c-58b5-4513-94e5-63f04f362680")
+		(property "Reference" "U8"
+			(at 111.76 62.23 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Value" "LMR54406DBVR"
+			(at 111.76 64.77 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
+			(at 111.76 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4116,18 +5917,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 171.45 91.948 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 171.45 87.63 0)
+		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr54406.pdf"
+			(at 111.76 80.01 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4137,8 +5928,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 171.45 87.63 0)
+		(property "Description" "4V to 36V, 0.6A Synchronous Buck Converter, 1.1MHz, PFM, SOT-23-6"
+			(at 111.76 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4148,8 +5939,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 171.45 87.63 0)
+		(property "Spec_ID" "U-SOT23-6-LMR54406DBVR"
+			(at 111.76 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4159,32 +5950,8 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "c9ee24e5-bcb4-41f8-a998-b5b5735d3442")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0111")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 111.76 78.74 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "270b6792-63b2-41a5-942d-cb9a4dcb1598")
-		(property "Reference" "#PWR0104"
-			(at 111.76 85.09 0)
+		(property "Package" "SOT-23-6"
+			(at 111.76 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4194,18 +5961,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 111.76 83.058 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 111.76 78.74 0)
+		(property "Function" "Synchronous Buck Converter"
+			(at 111.76 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4215,8 +5972,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 111.76 78.74 0)
+		(property "Supply_Voltage" "4V to 36V"
+			(at 111.76 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4226,8 +5983,8 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 111.76 78.74 0)
+		(property "Manufacturer" "Texas Instruments"
+			(at 111.76 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4237,31 +5994,8 @@
 				)
 			)
 		)
-		(pin "1"
-			(uuid "403eb89c-315f-411a-96b7-b46253eec0de")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0104")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 181.61 137.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "392988ef-8b14-4ce6-a631-0167e4f87495")
-		(property "Reference" "#PWR0114"
-			(at 181.61 143.51 0)
+		(property "MPN" "LMR54406DBVR"
+			(at 111.76 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4271,18 +6005,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 181.61 141.478 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 181.61 137.16 0)
+		(property "LCSC" "N/A"
+			(at 111.76 72.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4292,694 +6016,10 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 181.61 137.16 0)
+		(property "Stock" "N/A"
+			(at 111.76 72.39 0)
 			(hide yes)
 			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 181.61 137.16 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "32405443-5b39-47d8-b006-1036f0c438c7")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0114")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 224.79 92.71 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3dfeae1b-e39e-4f73-9d21-64f2ffc7f7bf")
-		(property "Reference" "#PWR0117"
-			(at 224.79 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 224.79 97.028 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 224.79 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.79 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 224.79 92.71 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4b0f8974-e2df-41f5-ac96-8a44e688d974")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0117")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 152.4 146.05 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "3e883432-fdd0-4057-b400-c267850e2704")
-		(property "Reference" "#PWR0107"
-			(at 152.4 152.4 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 152.4 150.368 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 152.4 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 152.4 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 152.4 146.05 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "70b282b7-788d-4213-94fd-e194bb146914")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0107")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 113.03 128.27 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "424f3ee0-3d9c-4903-8cd8-c8a5a0efff21")
-		(property "Reference" "#PWR0105"
-			(at 113.03 134.62 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 113.03 132.588 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 113.03 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 113.03 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 113.03 128.27 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "2ccd7216-7204-4959-b07b-a3a029959e5d")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0105")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 151.13 96.52 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4526e286-7b7e-4694-8321-ee4f9ac176f6")
-		(property "Reference" "#PWR0106"
-			(at 151.13 102.87 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 151.13 100.838 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 151.13 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 151.13 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 151.13 96.52 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "656bc4f4-a014-4a04-8b1c-6a8fad4d0520")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0106")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "passives:Database_Resistors_0.1pct/R-0603-118K-0.1%-0.1W-75V-25ppm")
-		(at 151.13 80.01 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "456a2271-259f-4903-8143-8e09a53cb8c4")
-		(property "Reference" "R16"
-			(at 152.908 77.216 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "118k"
-			(at 152.908 79.248 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 149.352 80.01 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/PYu-RT_1-to-0.01_RoHS_L"
-			(at 151.13 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES 118k 0.1% 0603 Thin Film 0.1W 75V 25ppm"
-			(at 151.13 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec_ID" "R-0603-118K-0.1%-0.1W-75V-25ppm"
-			(at 151.13 80.01 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0603"
-			(at 155.448 83.312 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "0.1%"
-			(at 155.194 81.28 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "0.1W (1/10W)"
-			(at 151.13 80.01 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "75V"
-			(at 151.13 80.01 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "TCR" "+/-25ppm/C"
-			(at 151.13 80.01 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 151.13 80.01 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RT0603BRD07118KL"
-			(at 151.13 80.01 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Alt_MPNs" "TNPW0603118KBEEA; ERA-3AEB1183V"
-			(at 151.13 80.01 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sources" "3"
-			(at 151.13 80.01 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "a70e6f78-ea73-4828-afa9-2df495abb83f")
-		)
-		(pin "2"
-			(uuid "0a5330a0-50cf-4566-bd02-46ac0d5e46a8")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "R16")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "passives:Database_Ceramic_Capacitors/C-0603-2U2-X5R-20%-50V")
-		(at 96.52 72.39 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "4f78f05e-88c8-44e3-ab78-2188d9cebef5")
-		(property "Reference" "C51"
-			(at 99.06 70.104 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "2.2u"
-			(at 99.06 71.882 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 96.52 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM188R61H225ME11"
-			(at 96.52 72.39 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP CER 2.2uF 50V X5R 0603 ±20%"
-			(at 96.52 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec_ID" "C-0603-2U2-X5R-20%-50V"
-			(at 96.52 72.39 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0603"
-			(at 101.6 77.978 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Dielectric" "X5R"
-			(at 100.838 75.946 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±20%"
-			(at 96.52 72.39 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 100.838 73.914 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 96.52 72.39 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM188R61H225ME11D"
-			(at 96.52 72.39 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C668357"
-			(at 96.52 72.39 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "3490"
-			(at 96.52 72.39 0)
-			(hide yes)
-			(show_name yes)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -4988,9 +6028,9 @@
 			)
 		)
 		(property "Lifecycle" "In Production"
-			(at 96.52 72.39 0)
+			(at 111.76 72.39 0)
 			(hide yes)
-			(show_name yes)
+			(show_name no)
 			(do_not_autoplace no)
 			(effects
 				(font
@@ -4999,211 +6039,35 @@
 			)
 		)
 		(pin "2"
-			(uuid "54ef3c0b-1de7-437d-aabe-1a0acc317df2")
+			(uuid "bfc93f3a-7346-4daa-9444-6511446f4cfe")
 		)
 		(pin "1"
-			(uuid "2bf58346-558c-4a6a-ab8e-a326876f041b")
+			(uuid "16b557fa-36e5-44f2-bcc6-3fbbb29fb824")
+		)
+		(pin "4"
+			(uuid "82a6072a-71fc-4986-933a-6627d6ebbb6e")
+		)
+		(pin "5"
+			(uuid "9d6ccbae-90cc-4644-a29c-8ed77b3c33c9")
+		)
+		(pin "6"
+			(uuid "e18ba0e3-c488-41d0-96c3-c81e22c64bcf")
+		)
+		(pin "3"
+			(uuid "1467b83a-5281-4fc5-b471-4926dafefe16")
 		)
 		(instances
 			(project "Power_Board"
 				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "C51")
+					(reference "U8")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "passives:Database_Ceramic_Capacitors/C-0603-100N-X7R-10%-100V")
-		(at 130.81 69.85 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "51905acb-26f1-4984-950b-1dedca9c86e6")
-		(property "Reference" "C53"
-			(at 132.588 63.5 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 132.588 65.532 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 130.81 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM188R72A104KA35"
-			(at 130.81 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP CER 100nF 100V X7R 0603 ±10%"
-			(at 130.81 80.01 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec_ID" "C-0603-100N-X7R-10%-100V"
-			(at 130.81 69.85 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0603"
-			(at 135.382 71.12 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Dielectric" "X7R"
-			(at 134.874 69.342 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±10%"
-			(at 130.81 69.85 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "100V"
-			(at 135.128 67.564 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 130.81 69.85 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM188R72A104KA35D"
-			(at 130.81 69.85 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C77058"
-			(at 130.81 69.85 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "37613"
-			(at 130.81 69.85 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Lifecycle" "In Production"
-			(at 130.81 69.85 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "c35dd497-1774-4b61-b2a3-c8fe5c8b97d8")
-		)
-		(pin "2"
-			(uuid "9f2ea4d5-8ce6-4a51-a470-debe7432eb4c")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "C53")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "passives:Database_Resistors_0.1pct/R-0603-309K-0.1%-0.1W-75V-25ppm")
-		(at 152.4 129.54 0)
+		(lib_id "power:GND")
+		(at 88.9 128.27 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -5212,386 +6076,9 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "5c2e78a9-2b5d-40b1-88e5-a520828ebb01")
-		(property "Reference" "R18"
-			(at 157.988 126.492 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "309k"
-			(at 159.004 128.524 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 154.178 129.54 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/PYu-RT_1-to-0.01_RoHS_L"
-			(at 152.4 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES 309k 0.1% 0603 Thin Film 0.1W 75V 25ppm"
-			(at 152.4 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec_ID" "R-0603-309K-0.1%-0.1W-75V-25ppm"
-			(at 152.4 129.54 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0603"
-			(at 156.718 132.588 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "0.1%"
-			(at 156.464 130.556 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "0.1W (1/10W)"
-			(at 152.4 129.54 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "75V"
-			(at 152.4 129.54 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "TCR" "+/-25ppm/C"
-			(at 152.4 129.54 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 152.4 129.54 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RT0603BRD07309KL"
-			(at 152.4 129.54 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Alt_MPNs" "TNPW0603309KBEEA; ERA-3AEB3093V"
-			(at 152.4 129.54 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sources" "3"
-			(at 152.4 129.54 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "97eecdaf-3e36-4474-a452-b0c488d1defd")
-		)
-		(pin "2"
-			(uuid "cd86daeb-b42d-4f42-9e11-f6847c20e213")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "R18")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "passives:Database_Ceramic_Capacitors/C-1210-10U-X7R-20%-63V")
-		(at 224.79 88.9 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "5f3da89b-6c25-449c-9745-d94c1738766f")
-		(property "Reference" "C60"
-			(at 226.822 85.344 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u"
-			(at 226.822 87.376 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 224.79 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71J106MA12"
-			(at 224.79 88.9 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP CER 10uF 63V X7R 1210 ±20%"
-			(at 224.79 99.06 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec_ID" "C-1210-10U-X7R-20%-63V"
-			(at 224.79 88.9 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "1210"
-			(at 229.362 92.964 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Dielectric" "X7R"
-			(at 228.854 91.186 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±20%"
-			(at 224.79 88.9 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "63V"
-			(at 228.6 89.408 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 224.79 88.9 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM32ER71J106MA12L"
-			(at 224.79 88.9 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C703129"
-			(at 224.79 88.9 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "260"
-			(at 224.79 88.9 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Lifecycle" "NRND"
-			(at 224.79 88.9 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "836a449b-c500-4df5-8aca-9e2b01047142")
-		)
-		(pin "2"
-			(uuid "67d1a178-eb0d-4d7e-bacc-1f6453ba9483")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "C60")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 172.72 137.16 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "640d8358-3abc-4e0d-beb4-29d7513eb93d")
-		(property "Reference" "#PWR0112"
-			(at 172.72 143.51 0)
+		(uuid "981ea676-4a6d-4361-9685-c141b80c5d8d")
+		(property "Reference" "#PWR0103"
+			(at 88.9 134.62 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5602,7 +6089,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 172.72 141.478 0)
+			(at 88.9 132.588 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -5612,7 +6099,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 172.72 137.16 0)
+			(at 88.9 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5623,7 +6110,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 172.72 137.16 0)
+			(at 88.9 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5634,7 +6121,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 172.72 137.16 0)
+			(at 88.9 128.27 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -5645,277 +6132,12 @@
 			)
 		)
 		(pin "1"
-			(uuid "5a95da98-0b69-45fd-9103-671f489460da")
+			(uuid "917b9116-e17e-45a5-b40e-c9db6b87b239")
 		)
 		(instances
 			(project "Power_Board"
 				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0112")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 224.79 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "71de899e-a9e8-4158-b4e6-93b5acd8cc0f")
-		(property "Reference" "#PWR0116"
-			(at 224.79 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+3.3V_REF"
-			(at 224.536 77.216 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 224.79 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 224.79 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 224.79 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e658e6eb-252e-4115-aacb-84a56182502b")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0116")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "passives:Database_Ceramic_Capacitors/C-0603-100N-X7R-10%-100V")
-		(at 132.08 119.38 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "7267a647-cd30-4c98-972d-cdb5d14f6189")
-		(property "Reference" "C54"
-			(at 133.858 113.03 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "100n"
-			(at 133.858 115.062 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 132.08 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM188R72A104KA35"
-			(at 132.08 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP CER 100nF 100V X7R 0603 ±10%"
-			(at 132.08 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec_ID" "C-0603-100N-X7R-10%-100V"
-			(at 132.08 119.38 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0603"
-			(at 136.652 120.65 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Dielectric" "X7R"
-			(at 136.144 118.872 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±10%"
-			(at 132.08 119.38 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "100V"
-			(at 136.398 117.094 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 132.08 119.38 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM188R72A104KA35D"
-			(at 132.08 119.38 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C77058"
-			(at 132.08 119.38 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "37613"
-			(at 132.08 119.38 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Lifecycle" "In Production"
-			(at 132.08 119.38 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "747f88a3-126b-4421-a29c-9093fe8cec94")
-		)
-		(pin "2"
-			(uuid "d40a9da4-8328-4140-8c4f-e1eed74011bb")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "C54")
+					(reference "#PWR0103")
 					(unit 1)
 				)
 			)
@@ -5931,8 +6153,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "72ba1563-0dd1-4bd4-a4b6-1530a4ef2f7f")
-		(property "Reference" "C56"
+		(uuid "9d901e47-8ad7-4b94-8e90-1af6ada7df4f")
+		(property "Reference" "C58"
 			(at 165.862 127.254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6095,281 +6317,15 @@
 			)
 		)
 		(pin "1"
-			(uuid "75b896d8-2ccc-435d-9589-916863914ef0")
+			(uuid "4d1f5f16-3bf4-4f50-bdb4-ca921032b3c6")
 		)
 		(pin "2"
-			(uuid "d88290cf-c2cb-412c-9f3a-39d19335959a")
+			(uuid "4ef55155-4193-4654-a600-3d3a3543c0cb")
 		)
 		(instances
 			(project "Power_Board"
 				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "C56")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:GND")
-		(at 96.52 78.74 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "83147ffc-ca0d-46c0-af17-e0d868badd2d")
-		(property "Reference" "#PWR0102"
-			(at 96.52 85.09 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "GND"
-			(at 96.52 83.058 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 96.52 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 96.52 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 96.52 78.74 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "5340b23b-be3b-42a8-a756-2b0a6c3d7d62")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0102")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "passives:Database_Ceramic_Capacitors/C-1210-10U-X7R-20%-63V")
-		(at 171.45 81.28 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "86b0d422-39b1-43d1-aa85-7c129ab971c5")
-		(property "Reference" "C57"
-			(at 173.482 77.724 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u"
-			(at 173.482 79.756 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 171.45 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71J106MA12"
-			(at 171.45 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP CER 10uF 63V X7R 1210 ±20%"
-			(at 171.45 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec_ID" "C-1210-10U-X7R-20%-63V"
-			(at 171.45 81.28 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "1210"
-			(at 176.022 85.344 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Dielectric" "X7R"
-			(at 175.514 83.566 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±20%"
-			(at 171.45 81.28 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "63V"
-			(at 175.26 81.788 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 171.45 81.28 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM32ER71J106MA12L"
-			(at 171.45 81.28 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C703129"
-			(at 171.45 81.28 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "260"
-			(at 171.45 81.28 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Lifecycle" "NRND"
-			(at 171.45 81.28 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "b5bb7709-be34-4ddd-9dbd-31c42062c262")
-		)
-		(pin "2"
-			(uuid "2d121e30-8592-4d45-b9d1-f10f506855b1")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "C57")
+					(reference "C58")
 					(unit 1)
 				)
 			)
@@ -6377,7 +6333,7 @@
 	)
 	(symbol
 		(lib_id "TCR_LIB:LMR54406DBVR")
-		(at 120.65 72.39 0)
+		(at 113.03 121.92 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -6386,9 +6342,9 @@
 		(in_pos_files yes)
 		(dnp no)
 		(fields_autoplaced yes)
-		(uuid "921eaf6c-58b5-4513-94e5-63f04f362680")
-		(property "Reference" "U8"
-			(at 120.65 62.23 0)
+		(uuid "a2faea46-c8a3-47dc-ab84-2e994dd4ec00")
+		(property "Reference" "U9"
+			(at 113.03 111.76 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6398,7 +6354,7 @@
 			)
 		)
 		(property "Value" "LMR54406DBVR"
-			(at 120.65 64.77 0)
+			(at 113.03 114.3 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6408,7 +6364,7 @@
 			)
 		)
 		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 120.65 82.55 0)
+			(at 113.03 132.08 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6419,7 +6375,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr54406.pdf"
-			(at 120.65 80.01 0)
+			(at 113.03 129.54 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6430,7 +6386,7 @@
 			)
 		)
 		(property "Description" "4V to 36V, 0.6A Synchronous Buck Converter, 1.1MHz, PFM, SOT-23-6"
-			(at 120.65 72.39 0)
+			(at 113.03 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6441,7 +6397,7 @@
 			)
 		)
 		(property "Spec_ID" "U-SOT23-6-LMR54406DBVR"
-			(at 120.65 72.39 0)
+			(at 113.03 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6452,7 +6408,7 @@
 			)
 		)
 		(property "Package" "SOT-23-6"
-			(at 120.65 72.39 0)
+			(at 113.03 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6463,7 +6419,7 @@
 			)
 		)
 		(property "Function" "Synchronous Buck Converter"
-			(at 120.65 72.39 0)
+			(at 113.03 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6474,7 +6430,7 @@
 			)
 		)
 		(property "Supply_Voltage" "4V to 36V"
-			(at 120.65 72.39 0)
+			(at 113.03 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6485,7 +6441,7 @@
 			)
 		)
 		(property "Manufacturer" "Texas Instruments"
-			(at 120.65 72.39 0)
+			(at 113.03 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6496,7 +6452,7 @@
 			)
 		)
 		(property "MPN" "LMR54406DBVR"
-			(at 120.65 72.39 0)
+			(at 113.03 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6507,7 +6463,7 @@
 			)
 		)
 		(property "LCSC" "N/A"
-			(at 120.65 72.39 0)
+			(at 113.03 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6518,7 +6474,7 @@
 			)
 		)
 		(property "Stock" "N/A"
-			(at 120.65 72.39 0)
+			(at 113.03 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6529,7 +6485,7 @@
 			)
 		)
 		(property "Lifecycle" "In Production"
-			(at 120.65 72.39 0)
+			(at 113.03 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6540,35 +6496,35 @@
 			)
 		)
 		(pin "2"
-			(uuid "bfc93f3a-7346-4daa-9444-6511446f4cfe")
+			(uuid "0bb2bf67-f22a-4e1a-b81d-04a770ca86c1")
 		)
 		(pin "1"
-			(uuid "16b557fa-36e5-44f2-bcc6-3fbbb29fb824")
+			(uuid "fc57cb18-a558-4e78-bdda-33295b061bec")
 		)
 		(pin "4"
-			(uuid "82a6072a-71fc-4986-933a-6627d6ebbb6e")
+			(uuid "016b64d1-b67a-440d-a2fb-ee2cd99dd3ff")
 		)
 		(pin "5"
-			(uuid "9d6ccbae-90cc-4644-a29c-8ed77b3c33c9")
+			(uuid "3a19aefd-b7b2-44f7-8d26-d444a39024ea")
 		)
 		(pin "6"
-			(uuid "e18ba0e3-c488-41d0-96c3-c81e22c64bcf")
+			(uuid "5a2a7c95-ca53-4e34-91e5-ed152315eb68")
 		)
 		(pin "3"
-			(uuid "1467b83a-5281-4fc5-b471-4926dafefe16")
+			(uuid "a5a42433-b69c-49a3-a947-0034c2b8b725")
 		)
 		(instances
 			(project "Power_Board"
 				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "U8")
+					(reference "U9")
 					(unit 1)
 				)
 			)
 		)
 	)
 	(symbol
-		(lib_id "power:GND")
-		(at 97.79 128.27 0)
+		(lib_id "passives:Database_Resistors_0.1pct/R-0603-22K1-0.1%-0.1W-75V-25ppm")
+		(at 143.51 139.7 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -6577,9 +6533,31 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "981ea676-4a6d-4361-9685-c141b80c5d8d")
-		(property "Reference" "#PWR0103"
-			(at 97.79 134.62 0)
+		(uuid "ad2581d3-6c49-4462-89f5-504eb9a06e4c")
+		(property "Reference" "R19"
+			(at 149.352 137.414 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "22.1k"
+			(at 151.13 139.446 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
+			(at 145.288 139.7 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6589,18 +6567,8 @@
 				)
 			)
 		)
-		(property "Value" "GND"
-			(at 97.79 132.588 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 97.79 128.27 0)
+		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/PYu-RT_1-to-0.01_RoHS_L"
+			(at 143.51 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6610,8 +6578,8 @@
 				)
 			)
 		)
-		(property "Datasheet" ""
-			(at 97.79 128.27 0)
+		(property "Description" "RES 22.1k 0.1% 0603 Thin Film 0.1W 75V 25ppm"
+			(at 143.51 139.7 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6621,9 +6589,19 @@
 				)
 			)
 		)
-		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 97.79 128.27 0)
+		(property "Spec_ID" "R-0603-22K1-0.1%-0.1W-75V-25ppm"
+			(at 143.51 139.7 0)
 			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 148.336 143.51 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -6631,14 +6609,381 @@
 					(size 1.27 1.27)
 				)
 			)
+		)
+		(property "Tolerance" "0.1%"
+			(at 148.082 141.478 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Power" "0.1W (1/10W)"
+			(at 143.51 139.7 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "75V"
+			(at 143.51 139.7 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "TCR" "+/-25ppm/C"
+			(at 143.51 139.7 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Yageo"
+			(at 143.51 139.7 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "RT0603BRD0722K1L"
+			(at 143.51 139.7 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Alt_MPNs" "TNPW060322K1BEEA; ERA-3AEB2212V"
+			(at 143.51 139.7 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Sources" "3"
+			(at 143.51 139.7 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "62b39b5d-2720-4a85-981f-59ad18f6a669")
 		)
 		(pin "1"
-			(uuid "917b9116-e17e-45a5-b40e-c9db6b87b239")
+			(uuid "115d22b8-c9cc-45f9-80c4-550f1b593625")
 		)
 		(instances
 			(project "Power_Board"
 				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0103")
+					(reference "R19")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "passives:Database_Ceramic_Capacitors/C-0603-2U2-X5R-20%-50V")
+		(at 88.9 121.92 0)
+		(mirror y)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "af209b1b-febe-4967-97cc-6cade0c4b5d7")
+		(property "Reference" "C52"
+			(at 91.44 119.634 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "2.2u"
+			(at 91.44 121.412 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
+			(at 88.9 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM188R61H225ME11"
+			(at 88.9 121.92 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "CAP CER 2.2uF 50V X5R 0603 ±20%"
+			(at 88.9 132.08 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Spec_ID" "C-0603-2U2-X5R-20%-50V"
+			(at 88.9 121.92 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Package" "0603"
+			(at 93.98 127.508 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Dielectric" "X5R"
+			(at 93.218 125.476 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Tolerance" "±20%"
+			(at 88.9 121.92 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Voltage" "50V"
+			(at 93.218 123.444 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Manufacturer" "Murata"
+			(at 88.9 121.92 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "MPN" "GRM188R61H225ME11D"
+			(at 88.9 121.92 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "LCSC" "C668357"
+			(at 88.9 121.92 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Stock" "3490"
+			(at 88.9 121.92 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Lifecycle" "In Production"
+			(at 88.9 121.92 0)
+			(hide yes)
+			(show_name yes)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "e49d53d7-7e14-4495-9897-ef06229a5761")
+		)
+		(pin "1"
+			(uuid "324a2fab-9192-42fa-99fb-2a0ab7c87927")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "C52")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Reference_Voltage:REF3033")
+		(at 203.2 91.44 0)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(fields_autoplaced yes)
+		(uuid "b4444eca-b8a6-48d2-8b95-f61d6a4f6c8d")
+		(property "Reference" "U10"
+			(at 196.85 90.1699 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify right)
+			)
+		)
+		(property "Value" "REF3033"
+			(at 196.85 92.7099 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+				(justify right)
+			)
+		)
+		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
+			(at 203.2 102.87 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ref3033.pdf"
+			(at 205.74 100.33 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+					(italic yes)
+				)
+			)
+		)
+		(property "Description" "3.3V 50-ppm/°C Max, 50-μA, CMOS Voltage Reference, SOT-23-3"
+			(at 203.2 91.44 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "2"
+			(uuid "daf7b941-2e6b-48c8-a432-119c33506da2")
+		)
+		(pin "3"
+			(uuid "ed8034bf-2941-4aad-9be9-60a4b144136f")
+		)
+		(pin "1"
+			(uuid "f028868c-6be4-4e66-a71a-763bc1e426ca")
+		)
+		(instances
+			(project "Power_Board"
+				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
+					(reference "U10")
 					(unit 1)
 				)
 			)
@@ -6654,8 +6999,8 @@
 		(on_board yes)
 		(in_pos_files yes)
 		(dnp no)
-		(uuid "9d901e47-8ad7-4b94-8e90-1af6ada7df4f")
-		(property "Reference" "C58"
+		(uuid "b98ba542-f3d5-4404-a494-df88f54b772e")
+		(property "Reference" "C59"
 			(at 174.752 127.254 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -6818,1006 +7163,6 @@
 			)
 		)
 		(pin "1"
-			(uuid "4d1f5f16-3bf4-4f50-bdb4-ca921032b3c6")
-		)
-		(pin "2"
-			(uuid "4ef55155-4193-4654-a600-3d3a3543c0cb")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "C58")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "TCR_LIB:LMR54406DBVR")
-		(at 121.92 121.92 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "a2faea46-c8a3-47dc-ab84-2e994dd4ec00")
-		(property "Reference" "U9"
-			(at 121.92 111.76 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "LMR54406DBVR"
-			(at 121.92 114.3 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23-6"
-			(at 121.92 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.ti.com/lit/ds/symlink/lmr54406.pdf"
-			(at 121.92 129.54 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "4V to 36V, 0.6A Synchronous Buck Converter, 1.1MHz, PFM, SOT-23-6"
-			(at 121.92 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec_ID" "U-SOT23-6-LMR54406DBVR"
-			(at 121.92 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "SOT-23-6"
-			(at 121.92 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Function" "Synchronous Buck Converter"
-			(at 121.92 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Supply_Voltage" "4V to 36V"
-			(at 121.92 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Texas Instruments"
-			(at 121.92 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "LMR54406DBVR"
-			(at 121.92 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "N/A"
-			(at 121.92 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "N/A"
-			(at 121.92 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Lifecycle" "In Production"
-			(at 121.92 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "0bb2bf67-f22a-4e1a-b81d-04a770ca86c1")
-		)
-		(pin "1"
-			(uuid "fc57cb18-a558-4e78-bdda-33295b061bec")
-		)
-		(pin "4"
-			(uuid "016b64d1-b67a-440d-a2fb-ee2cd99dd3ff")
-		)
-		(pin "5"
-			(uuid "3a19aefd-b7b2-44f7-8d26-d444a39024ea")
-		)
-		(pin "6"
-			(uuid "5a2a7c95-ca53-4e34-91e5-ed152315eb68")
-		)
-		(pin "3"
-			(uuid "a5a42433-b69c-49a3-a947-0034c2b8b725")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "U9")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+24V")
-		(at 85.09 67.31 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "a9bb705a-0151-4acb-a6ee-dc4082d1cc90")
-		(property "Reference" "#PWR0100"
-			(at 85.09 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+24V"
-			(at 85.09 63.246 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 85.09 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 85.09 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 85.09 67.31 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "d0999ead-f8d7-4c37-a6ed-a764baf1a502")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0100")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "passives:Database_Resistors_0.1pct/R-0603-22K1-0.1%-0.1W-75V-25ppm")
-		(at 152.4 139.7 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ad2581d3-6c49-4462-89f5-504eb9a06e4c")
-		(property "Reference" "R19"
-			(at 158.242 137.414 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "22.1k"
-			(at 160.02 139.446 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 154.178 139.7 90)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/PYu-RT_1-to-0.01_RoHS_L"
-			(at 152.4 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "RES 22.1k 0.1% 0603 Thin Film 0.1W 75V 25ppm"
-			(at 152.4 139.7 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec_ID" "R-0603-22K1-0.1%-0.1W-75V-25ppm"
-			(at 152.4 139.7 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0603"
-			(at 157.226 143.51 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "0.1%"
-			(at 156.972 141.478 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Power" "0.1W (1/10W)"
-			(at 152.4 139.7 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "75V"
-			(at 152.4 139.7 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "TCR" "+/-25ppm/C"
-			(at 152.4 139.7 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Yageo"
-			(at 152.4 139.7 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "RT0603BRD0722K1L"
-			(at 152.4 139.7 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Alt_MPNs" "TNPW060322K1BEEA; ERA-3AEB2212V"
-			(at 152.4 139.7 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Sources" "3"
-			(at 152.4 139.7 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "62b39b5d-2720-4a85-981f-59ad18f6a669")
-		)
-		(pin "1"
-			(uuid "115d22b8-c9cc-45f9-80c4-550f1b593625")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "R19")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+5V")
-		(at 167.64 71.12 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "ad374fad-f60b-448c-be0d-f1eede724a53")
-		(property "Reference" "#PWR0110"
-			(at 167.64 74.93 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+5V"
-			(at 167.386 67.056 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 167.64 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 167.64 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+5V\""
-			(at 167.64 71.12 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "e78a8b2f-df8c-4e68-8af9-09c753b74776")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0110")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "passives:Database_Ceramic_Capacitors/C-0603-2U2-X5R-20%-50V")
-		(at 97.79 121.92 0)
-		(mirror y)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "af209b1b-febe-4967-97cc-6cade0c4b5d7")
-		(property "Reference" "C52"
-			(at 100.33 119.634 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "2.2u"
-			(at 100.33 121.412 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_0603_1608Metric"
-			(at 97.79 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM188R61H225ME11"
-			(at 97.79 121.92 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP CER 2.2uF 50V X5R 0603 ±20%"
-			(at 97.79 132.08 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec_ID" "C-0603-2U2-X5R-20%-50V"
-			(at 97.79 121.92 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "0603"
-			(at 102.87 127.508 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Dielectric" "X5R"
-			(at 102.108 125.476 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±20%"
-			(at 97.79 121.92 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "50V"
-			(at 102.108 123.444 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 97.79 121.92 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM188R61H225ME11D"
-			(at 97.79 121.92 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C668357"
-			(at 97.79 121.92 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "3490"
-			(at 97.79 121.92 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Lifecycle" "In Production"
-			(at 97.79 121.92 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "e49d53d7-7e14-4495-9897-ef06229a5761")
-		)
-		(pin "1"
-			(uuid "324a2fab-9192-42fa-99fb-2a0ab7c87927")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "C52")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "Reference_Voltage:REF3033")
-		(at 212.09 82.55 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(fields_autoplaced yes)
-		(uuid "b4444eca-b8a6-48d2-8b95-f61d6a4f6c8d")
-		(property "Reference" "U10"
-			(at 205.74 81.2799 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify right)
-			)
-		)
-		(property "Value" "REF3033"
-			(at 205.74 83.8199 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-				(justify right)
-			)
-		)
-		(property "Footprint" "Package_TO_SOT_SMD:SOT-23"
-			(at 212.09 93.98 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Datasheet" "http://www.ti.com/lit/ds/symlink/ref3033.pdf"
-			(at 214.63 91.44 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-					(italic yes)
-				)
-			)
-		)
-		(property "Description" "3.3V 50-ppm/°C Max, 50-μA, CMOS Voltage Reference, SOT-23-3"
-			(at 212.09 82.55 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "2"
-			(uuid "daf7b941-2e6b-48c8-a432-119c33506da2")
-		)
-		(pin "3"
-			(uuid "ed8034bf-2941-4aad-9be9-60a4b144136f")
-		)
-		(pin "1"
-			(uuid "f028868c-6be4-4e66-a71a-763bc1e426ca")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "U10")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "passives:Database_Ceramic_Capacitors/C-1210-10U-X7R-20%-63V")
-		(at 181.61 130.81 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "b98ba542-f3d5-4404-a494-df88f54b772e")
-		(property "Reference" "C59"
-			(at 183.642 127.254 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Value" "10u"
-			(at 183.642 129.286 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-				(justify left)
-			)
-		)
-		(property "Footprint" "Capacitor_SMD:C_1210_3225Metric"
-			(at 181.61 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" "https://www.murata.com/en-us/products/productdetail?partno=GRM32ER71J106MA12"
-			(at 181.61 130.81 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "CAP CER 10uF 63V X7R 1210 ±20%"
-			(at 181.61 140.97 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Spec_ID" "C-1210-10U-X7R-20%-63V"
-			(at 181.61 130.81 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Package" "1210"
-			(at 186.182 134.874 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Dielectric" "X7R"
-			(at 185.674 133.096 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Tolerance" "±20%"
-			(at 181.61 130.81 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Voltage" "63V"
-			(at 185.42 131.318 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Manufacturer" "Murata"
-			(at 181.61 130.81 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "MPN" "GRM32ER71J106MA12L"
-			(at 181.61 130.81 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "LCSC" "C703129"
-			(at 181.61 130.81 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Stock" "260"
-			(at 181.61 130.81 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Lifecycle" "NRND"
-			(at 181.61 130.81 0)
-			(hide yes)
-			(show_name yes)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
 			(uuid "26f4f5ce-6880-484c-b741-571820267217")
 		)
 		(pin "2"
@@ -7834,7 +7179,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 163.83 137.16 0)
+		(at 154.94 137.16 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7844,7 +7189,7 @@
 		(dnp no)
 		(uuid "bcc6455c-fe00-4fad-af9d-2d40c0791cf2")
 		(property "Reference" "#PWR0109"
-			(at 163.83 143.51 0)
+			(at 154.94 143.51 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7855,7 +7200,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 163.83 141.478 0)
+			(at 154.94 141.478 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7865,7 +7210,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 163.83 137.16 0)
+			(at 154.94 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7876,7 +7221,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 137.16 0)
+			(at 154.94 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7887,7 +7232,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 163.83 137.16 0)
+			(at 154.94 137.16 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7911,7 +7256,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 162.56 87.63 0)
+		(at 153.67 87.63 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -7921,7 +7266,7 @@
 		(dnp no)
 		(uuid "c062e0fc-d3c9-49d3-a607-26597400b55f")
 		(property "Reference" "#PWR0108"
-			(at 162.56 93.98 0)
+			(at 153.67 93.98 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7932,7 +7277,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 162.56 91.948 0)
+			(at 153.67 91.948 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -7942,7 +7287,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 162.56 87.63 0)
+			(at 153.67 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7953,7 +7298,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 162.56 87.63 0)
+			(at 153.67 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7964,7 +7309,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 162.56 87.63 0)
+			(at 153.67 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -7987,85 +7332,8 @@
 		)
 	)
 	(symbol
-		(lib_id "power:+12V")
-		(at 176.53 120.65 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "c1161683-b511-4a68-bee2-08b8c3ef2d11")
-		(property "Reference" "#PWR0113"
-			(at 176.53 124.46 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+12V"
-			(at 176.276 116.84 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 176.53 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 176.53 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+12V\""
-			(at 176.53 120.65 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "7ca8ac3e-8e34-49d5-b43b-0662ae3ffab8")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/d89cfa09-e0d1-44ae-b34d-ce320f2345ac"
-					(reference "#PWR0113")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
 		(lib_id "passives:Database_Resistors_0.1pct/R-0603-22K1-0.1%-0.1W-75V-25ppm")
-		(at 151.13 90.17 0)
+		(at 142.24 90.17 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -8076,7 +7344,7 @@
 		(dnp no)
 		(uuid "d149bfe4-faa2-41a4-a92b-d2500854fa2d")
 		(property "Reference" "R17"
-			(at 156.718 87.63 0)
+			(at 147.828 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8087,7 +7355,7 @@
 			)
 		)
 		(property "Value" "22.1k"
-			(at 158.242 89.662 0)
+			(at 149.352 89.662 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8098,7 +7366,7 @@
 			)
 		)
 		(property "Footprint" "Resistor_SMD:R_0603_1608Metric"
-			(at 152.908 90.17 90)
+			(at 144.018 90.17 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8109,7 +7377,7 @@
 			)
 		)
 		(property "Datasheet" "https://www.yageogroup.com/content/datasheet/asset/file/PYu-RT_1-to-0.01_RoHS_L"
-			(at 151.13 90.17 0)
+			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8120,7 +7388,7 @@
 			)
 		)
 		(property "Description" "RES 22.1k 0.1% 0603 Thin Film 0.1W 75V 25ppm"
-			(at 151.13 90.17 0)
+			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8131,7 +7399,7 @@
 			)
 		)
 		(property "Spec_ID" "R-0603-22K1-0.1%-0.1W-75V-25ppm"
-			(at 151.13 90.17 0)
+			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -8142,7 +7410,7 @@
 			)
 		)
 		(property "Package" "0603"
-			(at 155.448 93.726 0)
+			(at 146.558 93.726 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8152,7 +7420,7 @@
 			)
 		)
 		(property "Tolerance" "0.1%"
-			(at 155.194 91.694 0)
+			(at 146.304 91.694 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8162,7 +7430,7 @@
 			)
 		)
 		(property "Power" "0.1W (1/10W)"
-			(at 151.13 90.17 0)
+			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -8173,7 +7441,7 @@
 			)
 		)
 		(property "Voltage" "75V"
-			(at 151.13 90.17 0)
+			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -8184,7 +7452,7 @@
 			)
 		)
 		(property "TCR" "+/-25ppm/C"
-			(at 151.13 90.17 0)
+			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -8195,7 +7463,7 @@
 			)
 		)
 		(property "Manufacturer" "Yageo"
-			(at 151.13 90.17 0)
+			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -8206,7 +7474,7 @@
 			)
 		)
 		(property "MPN" "RT0603BRD0722K1L"
-			(at 151.13 90.17 0)
+			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -8217,7 +7485,7 @@
 			)
 		)
 		(property "Alt_MPNs" "TNPW060322K1BEEA; ERA-3AEB2212V"
-			(at 151.13 90.17 0)
+			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -8228,7 +7496,7 @@
 			)
 		)
 		(property "Sources" "3"
-			(at 151.13 90.17 0)
+			(at 142.24 90.17 0)
 			(hide yes)
 			(show_name yes)
 			(do_not_autoplace no)
@@ -8255,7 +7523,7 @@
 	)
 	(symbol
 		(lib_id "TCR_LIB:TYS5040220M-10")
-		(at 144.78 121.92 90)
+		(at 135.89 121.92 90)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8265,7 +7533,7 @@
 		(dnp no)
 		(uuid "dd8f3656-2b96-4244-93b3-cac3cc16fbf2")
 		(property "Reference" "L5"
-			(at 145.542 117.094 90)
+			(at 136.652 117.094 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8275,7 +7543,7 @@
 			)
 		)
 		(property "Value" "TYS5040220M-10"
-			(at 149.098 119.126 90)
+			(at 140.208 119.126 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8285,7 +7553,7 @@
 			)
 		)
 		(property "Footprint" "TCR_Measurement:L_Laird_TYS5040_5x5"
-			(at 144.78 121.92 0)
+			(at 135.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8296,7 +7564,7 @@
 			)
 		)
 		(property "Datasheet" "https://prod-parts-data.s3.amazonaws.com/TYS50402R2N-10/datasheet/1_TYS50402R2N-10-Laird-datasheet-150755934.pdf"
-			(at 144.78 121.92 0)
+			(at 135.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8307,7 +7575,7 @@
 			)
 		)
 		(property "Description" "Laird TYS5040 shielded power inductor, 22 uH +/-20%, 1.50 A, 155 mOhm max, 5.0x5.0x4.0 mm"
-			(at 144.78 121.92 0)
+			(at 135.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8318,7 +7586,7 @@
 			)
 		)
 		(property "Spec_ID" "L-TYS5040-22U-20%-1A5-155M"
-			(at 144.78 121.92 0)
+			(at 135.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8329,7 +7597,7 @@
 			)
 		)
 		(property "Package" "TYS5040"
-			(at 144.78 121.92 0)
+			(at 135.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8340,7 +7608,7 @@
 			)
 		)
 		(property "Tolerance" "±20%"
-			(at 144.78 121.92 0)
+			(at 135.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8351,7 +7619,7 @@
 			)
 		)
 		(property "Current" "1.5A"
-			(at 144.78 123.698 90)
+			(at 135.89 123.698 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8361,7 +7629,7 @@
 			)
 		)
 		(property "DCR" "155mΩ"
-			(at 144.526 125.73 90)
+			(at 135.636 125.73 90)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8371,7 +7639,7 @@
 			)
 		)
 		(property "Manufacturer" "Laird"
-			(at 144.78 121.92 0)
+			(at 135.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8382,7 +7650,7 @@
 			)
 		)
 		(property "MPN" "TYS5040220M-10"
-			(at 144.78 121.92 0)
+			(at 135.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8393,7 +7661,7 @@
 			)
 		)
 		(property "LCSC" "N/A"
-			(at 144.78 121.92 0)
+			(at 135.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8404,7 +7672,7 @@
 			)
 		)
 		(property "Stock" "N/A"
-			(at 144.78 121.92 0)
+			(at 135.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8415,7 +7683,7 @@
 			)
 		)
 		(property "Lifecycle" "In Production"
-			(at 144.78 121.92 0)
+			(at 135.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8426,7 +7694,7 @@
 			)
 		)
 		(property "Inductance" "22uH"
-			(at 144.78 121.92 0)
+			(at 135.89 121.92 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8453,7 +7721,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 209.55 92.71 0)
+		(at 200.66 101.6 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -8463,7 +7731,7 @@
 		(dnp no)
 		(uuid "fb26ebe1-d060-46c6-a61d-b00e3ef16964")
 		(property "Reference" "#PWR0115"
-			(at 209.55 99.06 0)
+			(at 200.66 107.95 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8474,7 +7742,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 209.55 97.028 0)
+			(at 200.66 105.918 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8484,7 +7752,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 209.55 92.71 0)
+			(at 200.66 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8495,7 +7763,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 209.55 92.71 0)
+			(at 200.66 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -8506,7 +7774,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 209.55 92.71 0)
+			(at 200.66 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)

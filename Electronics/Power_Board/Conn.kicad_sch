@@ -1544,7 +1544,7 @@
 	)
 	(text "LBA350PS24 (350W AC/DC Conv, 24V output) OR\nLRS-200-24 (300W AC/DC Conv, 24V output) "
 		(exclude_from_sim no)
-		(at 74.93 80.264 0)
+		(at 73.66 75.184 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1553,7 +1553,7 @@
 		(uuid "7ea11b72-dd35-4904-a762-09d835809e36")
 	)
 	(bus_entry
-		(at 212.09 82.55)
+		(at 210.82 88.9)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -1562,7 +1562,7 @@
 		(uuid "87b4781a-6f13-46a3-bcea-aa9ece95e4c7")
 	)
 	(bus_entry
-		(at 209.55 82.55)
+		(at 208.28 88.9)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -1571,7 +1571,7 @@
 		(uuid "9d6b1662-3eb4-48a4-82d7-3f7226b2589b")
 	)
 	(bus_entry
-		(at 214.63 82.55)
+		(at 213.36 88.9)
 		(size -2.54 2.54)
 		(stroke
 			(width 0)
@@ -1581,7 +1581,7 @@
 	)
 	(bus
 		(pts
-			(xy 209.55 82.55) (xy 229.87 82.55)
+			(xy 208.28 88.9) (xy 228.6 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1601,7 +1601,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 107.95) (xy 185.42 107.95)
+			(xy 167.64 114.3) (xy 184.15 114.3)
 		)
 		(stroke
 			(width 0)
@@ -1621,7 +1621,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 87.63) (xy 209.55 87.63)
+			(xy 167.64 93.98) (xy 208.28 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1631,7 +1631,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 92.71) (xy 185.42 92.71)
+			(xy 167.64 99.06) (xy 184.15 99.06)
 		)
 		(stroke
 			(width 0)
@@ -1641,7 +1641,7 @@
 	)
 	(wire
 		(pts
-			(xy 135.89 81.28) (xy 135.89 86.36)
+			(xy 135.89 76.2) (xy 135.89 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1651,7 +1651,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 85.09) (xy 207.01 85.09)
+			(xy 167.64 91.44) (xy 205.74 91.44)
 		)
 		(stroke
 			(width 0)
@@ -1661,7 +1661,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 97.79) (xy 185.42 97.79)
+			(xy 167.64 104.14) (xy 184.15 104.14)
 		)
 		(stroke
 			(width 0)
@@ -1671,7 +1671,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 78.74) (xy 132.08 78.74)
+			(xy 125.73 73.66) (xy 193.04 73.66)
 		)
 		(stroke
 			(width 0)
@@ -1681,7 +1681,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 90.17) (xy 212.09 90.17)
+			(xy 167.64 96.52) (xy 210.82 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1691,7 +1691,7 @@
 	)
 	(bus
 		(pts
-			(xy 208.28 82.55) (xy 209.55 82.55)
+			(xy 207.01 88.9) (xy 208.28 88.9)
 		)
 		(stroke
 			(width 0)
@@ -1701,7 +1701,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 100.33) (xy 185.42 100.33)
+			(xy 167.64 106.68) (xy 184.15 106.68)
 		)
 		(stroke
 			(width 0)
@@ -1711,7 +1711,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 105.41) (xy 185.42 105.41)
+			(xy 167.64 111.76) (xy 184.15 111.76)
 		)
 		(stroke
 			(width 0)
@@ -1721,7 +1721,7 @@
 	)
 	(wire
 		(pts
-			(xy 129.54 83.82) (xy 129.54 87.63)
+			(xy 128.27 78.74) (xy 128.27 82.55)
 		)
 		(stroke
 			(width 0)
@@ -1741,7 +1741,7 @@
 	)
 	(wire
 		(pts
-			(xy 209.55 85.09) (xy 209.55 87.63)
+			(xy 208.28 91.44) (xy 208.28 93.98)
 		)
 		(stroke
 			(width 0)
@@ -1751,7 +1751,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 95.25) (xy 185.42 95.25)
+			(xy 167.64 101.6) (xy 184.15 101.6)
 		)
 		(stroke
 			(width 0)
@@ -1761,7 +1761,7 @@
 	)
 	(wire
 		(pts
-			(xy 127 81.28) (xy 135.89 81.28)
+			(xy 125.73 76.2) (xy 135.89 76.2)
 		)
 		(stroke
 			(width 0)
@@ -1771,7 +1771,7 @@
 	)
 	(wire
 		(pts
-			(xy 212.09 85.09) (xy 212.09 90.17)
+			(xy 210.82 91.44) (xy 210.82 96.52)
 		)
 		(stroke
 			(width 0)
@@ -1791,17 +1791,7 @@
 	)
 	(wire
 		(pts
-			(xy 132.08 78.74) (xy 132.08 77.47)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "ec1eeed4-813d-4271-bcff-008118c1a852")
-	)
-	(wire
-		(pts
-			(xy 127 83.82) (xy 129.54 83.82)
+			(xy 125.73 78.74) (xy 128.27 78.74)
 		)
 		(stroke
 			(width 0)
@@ -1811,7 +1801,7 @@
 	)
 	(wire
 		(pts
-			(xy 168.91 102.87) (xy 185.42 102.87)
+			(xy 167.64 109.22) (xy 184.15 109.22)
 		)
 		(stroke
 			(width 0)
@@ -1820,7 +1810,7 @@
 		(uuid "f6a88cad-609a-4804-bb34-a705f12cdcbd")
 	)
 	(label "SPI_SHARED_ISO.CLK"
-		(at 185.42 90.17 0)
+		(at 184.15 96.52 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1830,7 +1820,7 @@
 		(uuid "27befb96-383f-4467-a187-45ddb4e31d7c")
 	)
 	(label "SPI_SHARED_ISO{SPI}"
-		(at 208.28 82.55 0)
+		(at 207.01 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1840,7 +1830,7 @@
 		(uuid "7579d62a-a90b-418f-9419-fc768833da53")
 	)
 	(label "SPI_SHARED_ISO.MOSI"
-		(at 185.42 85.09 0)
+		(at 184.15 91.44 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1850,7 +1840,7 @@
 		(uuid "80b52ba3-b939-4c36-85ad-59efeb9c9522")
 	)
 	(label "SPI_SHARED_ISO.MISO"
-		(at 185.42 87.63 0)
+		(at 184.15 93.98 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1861,7 +1851,7 @@
 	)
 	(hierarchical_label "nCS_BUCK_OUT_TELEM_ISO"
 		(shape output)
-		(at 185.42 102.87 0)
+		(at 184.15 109.22 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1872,7 +1862,7 @@
 	)
 	(hierarchical_label "nCS_BUCK_VOUT_DAC_ISO"
 		(shape output)
-		(at 185.42 100.33 0)
+		(at 184.15 106.68 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1883,7 +1873,7 @@
 	)
 	(hierarchical_label "SPI_SHARED_ISO{SPI}"
 		(shape output)
-		(at 229.87 82.55 0)
+		(at 228.6 88.9 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1894,7 +1884,7 @@
 	)
 	(hierarchical_label "nCS_PUMP_SPEED_DAC_ISO"
 		(shape output)
-		(at 185.42 105.41 0)
+		(at 184.15 111.76 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1905,7 +1895,7 @@
 	)
 	(hierarchical_label "nCS_IO_EXPANDER_ISO"
 		(shape output)
-		(at 185.42 107.95 0)
+		(at 184.15 114.3 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1916,7 +1906,7 @@
 	)
 	(hierarchical_label "STEPPER_STEP_ISO"
 		(shape output)
-		(at 185.42 97.79 0)
+		(at 184.15 104.14 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1927,7 +1917,7 @@
 	)
 	(hierarchical_label "STEPPER_UART_RX_ISO"
 		(shape output)
-		(at 185.42 95.25 0)
+		(at 184.15 101.6 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1938,7 +1928,7 @@
 	)
 	(hierarchical_label "STEPPER_UART_TX_ISO"
 		(shape output)
-		(at 185.42 92.71 0)
+		(at 184.15 99.06 0)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -1946,6 +1936,17 @@
 			(justify left)
 		)
 		(uuid "f86bc27e-f272-441e-89e9-5b07a0d591ad")
+	)
+	(hierarchical_label "+24V_OUT"
+		(shape output)
+		(at 193.04 73.66 0)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify left)
+		)
+		(uuid "fd116a6f-1623-4913-8f0b-32a7973a6cc9")
 	)
 	(symbol
 		(lib_id "power:GND")
@@ -2026,7 +2027,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x03")
-		(at 121.92 81.28 0)
+		(at 120.65 76.2 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2037,7 +2038,7 @@
 		(dnp no)
 		(uuid "2920d1a1-dc31-4578-903f-376f5b3cab71")
 		(property "Reference" "J1"
-			(at 119.38 80.0099 0)
+			(at 118.11 74.9299 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2048,7 +2049,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x03"
-			(at 119.38 82.5499 0)
+			(at 118.11 77.4699 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2059,7 +2060,7 @@
 			)
 		)
 		(property "Footprint" "Package_SON:WSON-8-1EP_6x5mm_P1.27mm_EP3.4x4mm"
-			(at 121.92 81.28 0)
+			(at 120.65 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2070,7 +2071,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 121.92 81.28 0)
+			(at 120.65 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2081,7 +2082,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x03, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 121.92 81.28 0)
+			(at 120.65 76.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2111,7 +2112,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 135.89 86.36 0)
+		(at 135.89 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2121,7 +2122,7 @@
 		(dnp no)
 		(uuid "545b1489-1c27-48cf-8a79-3d26da38f1f2")
 		(property "Reference" "#PWR070"
-			(at 135.89 92.71 0)
+			(at 135.89 88.9 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2132,7 +2133,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 135.89 90.678 0)
+			(at 135.89 86.868 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2142,7 +2143,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 135.89 86.36 0)
+			(at 135.89 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2153,7 +2154,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 135.89 86.36 0)
+			(at 135.89 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2164,7 +2165,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 135.89 86.36 0)
+			(at 135.89 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2265,7 +2266,7 @@
 	)
 	(symbol
 		(lib_id "Connector:Screw_Terminal_01x10")
-		(at 163.83 95.25 0)
+		(at 162.56 101.6 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -2277,7 +2278,7 @@
 		(fields_autoplaced yes)
 		(uuid "6f5cf978-052c-4970-a059-6221a5187b8b")
 		(property "Reference" "J3"
-			(at 163.83 78.74 0)
+			(at 162.56 85.09 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2287,7 +2288,7 @@
 			)
 		)
 		(property "Value" "Screw_Terminal_01x10"
-			(at 163.83 81.28 0)
+			(at 162.56 87.63 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2297,7 +2298,7 @@
 			)
 		)
 		(property "Footprint" "TCR_Measurement:Laird_CM3440Z171R-10"
-			(at 163.83 95.25 0)
+			(at 162.56 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2308,7 +2309,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 163.83 95.25 0)
+			(at 162.56 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2319,7 +2320,7 @@
 			)
 		)
 		(property "Description" "Generic screw terminal, single row, 01x10, script generated (kicad-library-utils/schlib/autogen/connector/)"
-			(at 163.83 95.25 0)
+			(at 162.56 101.6 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2363,83 +2364,6 @@
 			(project "Power_Board"
 				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/38d3568c-71a1-4aec-ab90-3c8867ea5aa8"
 					(reference "J3")
-					(unit 1)
-				)
-			)
-		)
-	)
-	(symbol
-		(lib_id "power:+24V")
-		(at 132.08 77.47 0)
-		(unit 1)
-		(body_style 1)
-		(exclude_from_sim no)
-		(in_bom yes)
-		(on_board yes)
-		(in_pos_files yes)
-		(dnp no)
-		(uuid "9adacbc0-a11d-489f-abd7-29db5783d1ac")
-		(property "Reference" "#PWR069"
-			(at 132.08 81.28 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Value" "+24V"
-			(at 132.08 73.406 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Footprint" ""
-			(at 132.08 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Datasheet" ""
-			(at 132.08 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "Description" "Power symbol creates a global label with name \"+24V\""
-			(at 132.08 77.47 0)
-			(hide yes)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(pin "1"
-			(uuid "4d7ac8b2-85ea-4e12-81bd-21399ecaea3c")
-		)
-		(instances
-			(project "Power_Board"
-				(path "/ccc6b2ed-7136-4ce1-a2f1-54f916a5cbf4/38d3568c-71a1-4aec-ab90-3c8867ea5aa8"
-					(reference "#PWR069")
 					(unit 1)
 				)
 			)
@@ -2528,7 +2452,7 @@
 	)
 	(symbol
 		(lib_id "power:GNDPWR")
-		(at 129.54 87.63 0)
+		(at 128.27 82.55 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -2539,7 +2463,7 @@
 		(fields_autoplaced yes)
 		(uuid "bb932c4f-ea2c-4c9d-844e-7b20bca49e41")
 		(property "Reference" "#PWR0160"
-			(at 129.54 92.71 0)
+			(at 128.27 87.63 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2550,7 +2474,7 @@
 			)
 		)
 		(property "Value" "CHASSIS"
-			(at 129.413 91.44 0)
+			(at 128.143 86.36 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -2560,7 +2484,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 129.54 88.9 0)
+			(at 128.27 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2571,7 +2495,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 129.54 88.9 0)
+			(at 128.27 83.82 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -2582,7 +2506,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GNDPWR\" , global ground"
-			(at 129.54 87.63 0)
+			(at 128.27 82.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
