@@ -2879,7 +2879,7 @@
 		(uuid "149d9c6b-8557-4de8-b027-b95c7e4a5e85")
 	)
 	(bus_entry
-		(at 46.99 106.68)
+		(at 48.26 106.68)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -2897,7 +2897,7 @@
 		(uuid "2b888ad7-309c-4f4f-83c2-a0eeab0a8d5e")
 	)
 	(bus_entry
-		(at 44.45 106.68)
+		(at 45.72 106.68)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -2978,7 +2978,7 @@
 		(uuid "c9db5d29-6c17-496b-b89b-7a3d15e24336")
 	)
 	(bus_entry
-		(at 49.53 106.68)
+		(at 50.8 106.68)
 		(size 2.54 2.54)
 		(stroke
 			(width 0)
@@ -3248,7 +3248,7 @@
 	)
 	(wire
 		(pts
-			(xy 54.61 109.22) (xy 83.82 109.22)
+			(xy 54.61 109.22) (xy 90.17 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3468,7 +3468,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 111.76) (xy 52.07 109.22)
+			(xy 53.34 111.76) (xy 53.34 109.22)
 		)
 		(stroke
 			(width 0)
@@ -3878,7 +3878,7 @@
 	)
 	(wire
 		(pts
-			(xy 52.07 111.76) (xy 83.82 111.76)
+			(xy 53.34 111.76) (xy 90.17 111.76)
 		)
 		(stroke
 			(width 0)
@@ -3928,6 +3928,16 @@
 	)
 	(wire
 		(pts
+			(xy 48.26 116.84) (xy 48.26 109.22)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "81b238b3-9a55-4b4c-a1da-5fb767d6dda7")
+	)
+	(wire
+		(pts
 			(xy 238.76 29.21) (xy 238.76 31.75)
 		)
 		(stroke
@@ -3938,7 +3948,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 114.3) (xy 83.82 114.3)
+			(xy 50.8 114.3) (xy 90.17 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4018,16 +4028,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 116.84) (xy 46.99 109.22)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8958e126-8649-4b35-bc5b-7305b82c2e76")
-	)
-	(wire
-		(pts
 			(xy 121.92 104.14) (xy 125.73 104.14)
 		)
 		(stroke
@@ -4088,7 +4088,7 @@
 	)
 	(wire
 		(pts
-			(xy 49.53 109.22) (xy 49.53 114.3)
+			(xy 50.8 109.22) (xy 50.8 114.3)
 		)
 		(stroke
 			(width 0)
@@ -4428,16 +4428,6 @@
 	)
 	(wire
 		(pts
-			(xy 46.99 116.84) (xy 83.82 116.84)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "d98e3620-0b28-4dfd-9268-d4384f2b75dd")
-	)
-	(wire
-		(pts
 			(xy 99.06 96.52) (xy 125.73 96.52)
 		)
 		(stroke
@@ -4495,6 +4485,16 @@
 			(type default)
 		)
 		(uuid "eb6aa889-a3bd-460d-8734-e6a256101b85")
+	)
+	(wire
+		(pts
+			(xy 48.26 116.84) (xy 90.17 116.84)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f69460ea-b3c2-4596-8653-5c7cc1b0c62a")
 	)
 	(wire
 		(pts
@@ -4596,6 +4596,16 @@
 		)
 		(uuid "08fa4f7f-d3a6-46db-a1b4-b59f2605b941")
 	)
+	(label "{nCS_ISO}"
+		(at 50.8 106.68 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right bottom)
+		)
+		(uuid "093f5fe2-33f7-4280-b18a-a33a0c07aacb")
+	)
 	(label "STEPPER_UART_RX_ISO"
 		(at 99.06 96.52 0)
 		(effects
@@ -4647,7 +4657,7 @@
 		(uuid "1c902b4f-95e9-43fc-8620-1d3dc23a096d")
 	)
 	(label "nCS_BUCK_VOUT_DAC_ISO"
-		(at 83.82 109.22 180)
+		(at 90.17 109.22 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4665,16 +4675,6 @@
 			(justify left bottom)
 		)
 		(uuid "205922a6-7d2c-423e-8d1a-9fe844f637c0")
-	)
-	(label "nCS_ISO"
-		(at 52.07 106.68 180)
-		(effects
-			(font
-				(size 1.27 1.27)
-			)
-			(justify right bottom)
-		)
-		(uuid "207ae015-3e3e-4617-8b76-b4ae737ea45a")
 	)
 	(label "nCS_BUCK_OUT_TELEM"
 		(at 190.5 93.98 0)
@@ -4727,7 +4727,7 @@
 		(uuid "4c1838dc-3e83-447d-8386-cf672c3284ad")
 	)
 	(label "nCS_BUCK_OUT_TELEM_ISO"
-		(at 83.82 111.76 180)
+		(at 90.17 111.76 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4737,7 +4737,7 @@
 		(uuid "4c5cb957-c407-48e2-aabf-b9c326307712")
 	)
 	(label "nCS_PUMP_SPEED_DAC_ISO"
-		(at 83.82 114.3 180)
+		(at 90.17 114.3 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -4816,7 +4816,7 @@
 		)
 		(uuid "7cecd63b-fd3f-4b04-a3d5-ba52145bbae7")
 	)
-	(label "STEPPER_CTRL_ISO"
+	(label "{STEPPER_CTRL_ISO}"
 		(at 54.61 88.9 180)
 		(effects
 			(font
@@ -4876,7 +4876,7 @@
 		)
 		(uuid "9d9e76b8-e2bc-4abb-8635-aaebaf05b3cc")
 	)
-	(label "nCS"
+	(label "{nCS}"
 		(at 217.17 88.9 0)
 		(effects
 			(font
@@ -4887,7 +4887,7 @@
 		(uuid "a5fdf0c4-54f7-447a-84b9-a92a56f53781")
 	)
 	(label "nCS_IO_EXPANDER_ISO"
-		(at 83.82 116.84 180)
+		(at 90.17 116.84 180)
 		(effects
 			(font
 				(size 1.27 1.27)
@@ -5133,7 +5133,7 @@
 		)
 		(uuid "8a0d2e3d-eda9-4629-8ff9-eb5459f3d505")
 	)
-	(hierarchical_label "nCS_ISO"
+	(hierarchical_label "{nCS_ISO}"
 		(shape input)
 		(at 31.75 106.68 180)
 		(effects
@@ -5144,7 +5144,7 @@
 		)
 		(uuid "8c4d4d3a-917a-4236-b7b4-c0e99e2a49a4")
 	)
-	(hierarchical_label "STEPPER_CTRL_ISO"
+	(hierarchical_label "{STEPPER_CTRL_ISO}"
 		(shape input)
 		(at 35.56 88.9 180)
 		(effects
@@ -5166,7 +5166,7 @@
 		)
 		(uuid "e307b274-8051-4c6c-985e-379c8c034ac6")
 	)
-	(hierarchical_label "nCS"
+	(hierarchical_label "{nCS}"
 		(shape output)
 		(at 226.06 88.9 0)
 		(effects
